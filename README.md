@@ -14,6 +14,12 @@ The game is a Progressive Web App, so it installs straight from the website with
 
 Once installed it opens full-screen with its own icon, and solo games work offline.
 
+## Several players on one laptop
+
+On **Play here**, choose the number of players and how many **people are playing on this device**, then type their names. CPUs fill the other seats. Before each person's turn the game asks you to pass the laptop (or phone) to them.
+
+When hosting an online game, the host can also add extra players who share the host's laptop.
+
 ## Play online with friends
 
 1. One player taps **Play online → Host a game** and shares the 5-letter room code, the QR code or the invite link.
