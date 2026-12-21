@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ed">
+  <meta name="description" content="An original Singapore-themed city-route board game. Roll, ride, and discover the Lion City.">
+  <title>City Loop SG — Singapore, Your Way</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="city-scene.js" defer></script>
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="City Loop SG home">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>CITY LOOP</span>
+      </a>
+      <div class="topbar-center"><span class="live-dot"></span> SINGAPORE · THE LION CITY <span class="topbar-divider">/</span> A CITY-ROUTE BOARD GAME</div>
+      <button class="quiet-button" id="rules-button" type="button">How to play <span aria-hidden="true">↗</span></button>
+    </header>
+
+    <main>
+      <section class="intro-row">
+        <div>
+          <p class="eyebrow">A little city, a lot to discover</p>
+          <h1>Singapore, <span>your way.</span></h1>
+          <p class="intro-copy">Roll through hawker streets, heritage quarters, leafy parks, and waterfronts. Pick your ride and build a route around the Lion City.</p>
+        </div>
+        <div class="date-card" aria-live="polite">
+          <span class="date-label">YOUR CITY RUN</span>
+          <strong id="date-display">Ready when you are</strong>
+          <span id="day-display">Choose your crew and get rolling</span>
+        </div>
+      </section>
+
+      <section class="game-layout" aria-label="City Loop SG game">
+        <div class="board-column">
+          <div class="board-topline">
+            <div class="board-legend">
+                <span><i class="legend-dot hub-dot"></i> City hub</span>
+                <span><i class="legend-dot stop-dot"></i> Neighbourhood stop</span>
+            </div>
+              <span class="board-coordinates">SINGAPORE <span>•</span> 16 STOPS</span>
+          </div>
+          <div class="board-frame">
+            <div class="board-glow"></div>
+            <div class="board" id="board" aria-label="Game board"></div>
+            <div class="board-compass" aria-hidden="true"><span>N</span><i></i></div>
+            <button class="scene-reset" id="reset-scene" type="button" aria-label="Reset 3D map view" title="Reset map view">↻</button>
+            <div class="scene-hint">DRAG TO ORBIT <span>·</span> SCROLL TO ZOOM</div>
+            <div class="board-caption"><span class="caption-icon">✳</span> One day, one move. Explore Singapore.</div>
+          </div>
+          <div class="below-board">
+            <div class="route-key"><span class="route-line"></span><span>THE CITY CIRCUIT</span></div>
+            <span class="fine-print">A small bonus waits at every hub</span>
+          </div>
+        </div>
+
+        <aside class="side-column">
+          <section class="panel turn-panel">
+            <div class="panel-heading">
+              <div><p class="eyebrow">Your next move</p><h2>Choose your ride</h2></div>
+              <span class="turn-badge" id="turn-badge">SETUP</span>
+            </div>
+            <div class="active-player" id="active-player">
+              <span class="player-avatar avatar-teal">?</span>
+              <div><span class="micro-label">CURRENT PLAYER</span><strong id="active-name">Start a new city run</strong></div>
+              <span class="cash-pill" id="active-cash">—</span>
+            </div>
+            <div class="transport-label"><span>Choose your ride</span><span id="roll-summary">DICE · DISTANCE</span></div>
+            <div class="transport-options" id="transport-options">
+              <button class="transport-option selected" data-vehicle="bus" type="button" aria-pressed="true">
+                <span class="vehicle-icon bus-icon" aria-hidden="true">B</span><span class="vehicle-copy"><strong>Bus</strong><small>1 die · S$5</small></span><span class="option-check">✓</span>
+              </button>
+              <button class="transport-option" data-vehicle="bike" type="button" aria-pressed="false">
+                <span class="vehicle-icon bike-icon" aria-hidden="true">↗</span><span class="vehicle-copy"><strong>Bicycle</strong><small>3 dice · S$0</small></span><span class="option-check">✓</span>
+              </button>
+              <button class="transport-option" data-vehicle="car" type="button" aria-pressed="false">
+                <span class="vehicle-icon car-icon" aria-hidden="true">C</span><span class="vehicle-copy"><strong>Car</strong><small>4 dice · S$12</small></span><span class="option-check">✓</span>
+              </button>
+            </div>
+            <p class="route-hint" id="route-hint">Choose your starting stop to see its route connections.</p>
+            <div class="city-event" id="city-event" hidden aria-live="polite">
+              <span class="city-event-mark" aria-hidden="true">✦</span>
+              <div><span class="micro-label">THIS MONTH'S CITY SPOTLIGHT</span><strong id="city-event-title"></strong><p id="city-event-copy"></p></div>
+            </div>
+            <div class="dice-area">
+              <div class="dice-tray" id="dice-tray" aria-label="Dice result"><span class="dice-placeholder">Choose a ride, then roll</span></div>
+              <div class="roll-meta"><span id="roll-message">Your next stop is waiting.</span><span id="move-distance"></span></div>
+            </div>
+            <button class="primary-button" id="roll-button" type="button" disabled><span>Roll &amp; move</span><b aria-hidden="true">↗</b></button>
+            <button class="next-turn-button" id="next-turn-button" type="button" hidden>Next player <span>→</span></button>
+            <div class="inline-notice" id="notice" role="status" aria-live="polite"></div>
+          </section>
+
+          <section class="panel station-panel">
+            <div class="panel-heading station-heading">
+              <div><p class="eyebrow">Take a closer look</p><h2 id="station-title">Choose a stop</h2></div>
+              <span class="station-type" id="station-type">MAP</span>
+            </div>
+            <p class="station-description" id="station-description">Tap any neighbourhood to see its local flavour, monthly income, and travel links.</p>
+            <div class="station-offer" id="station-offer">
+              <span class="offer-icon">✦</span><span>Local offering will appear here</span>
+            </div>
+            <div class="station-facts">
+              <div><span>MONTHLY INCOME</span><strong id="station-income">—</strong></div>
+              <div><span>CLAIM VALUE</span><strong id="station-value">—</strong></div>
+              <div><span>ROUTES</span><strong id="station-links">—</strong></div>
+            </div>
+            <div class="station-owner" id="station-owner">Select a stop to inspect it.</div>
+            <button class="claim-button" id="claim-button" type="button" hidden>Claim this stop <span>↗</span></button>
+          </section>
+
+          <section class="panel players-panel">
+            <div class="panel-heading compact-heading"><div><p class="eyebrow">Around the table</p><h2>Players</h2></div><span class="player-count" id="player-count">0</span></div>
+            <div class="player-list" id="player-list"><p class="empty-players">Your crew will show up here.</p></div>
+          </section>
+        </aside>
+      </section>
+      <footer class="footer-line"><span>MADE FOR HAWKER STOPS &amp; CITY WALKS</span><span>NO TWO CITY RUNS ARE QUITE ALIKE <b>✳</b></span></footer>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="setup-modal" role="dialog" aria-modal="true" aria-labelledby="setup-title">
+    <form class="modal-card setup-card" id="setup-form">
+      <div class="modal-top">
+        <span class="modal-mark">✳</span>
+      </div>
+      <p class="eyebrow">Ready, steady, Singapore</p>
+      <h2 id="setup-title">Start a new<br><span>city run.</span></h2>
+      <p class="modal-copy">Pick your crew and decide how long you have to explore the Lion City, one move at a time.</p>
+      <label class="field-label" for="duration-input">CITY RUN LENGTH <strong><span id="duration-value">3</span> MONTHS</strong></label>
+      <input id="duration-input" type="range" min="1" max="10" value="3">
+      <div class="range-scale"><span>1 month</span><span>10 months</span></div>
+      <label class="field-label" for="player-number">PLAYERS</label>
+      <select id="player-number">
+        <option value="2">2 players</option><option value="3">3 players</option><option value="4">4 players</option>
+      </select>
+      <div class="name-fields" id="name-fields"></div>
+      <button class="primary-button start-button" type="submit"><span>Start city run</span><b aria-hidden="true">↗</b></button>
+      <button class="resume-button" id="resume-game-button" type="button" hidden>Continue saved run</button>
+      <p class="form-hint">One move advances one day. Each month is 30 days.</p>
+    </form>
+  </div>
+
+  <div class="modal-backdrop hidden" id="info-modal" role="dialog" aria-modal="true" aria-labelledby="info-title">
+    <div class="modal-card info-card">
+      <div class="modal-top"><span class="modal-mark">✳</span><button class="modal-close" data-close="info-modal" type="button" aria-label="Close rules">×</button></div>
+      <p class="eyebrow">The short version</p><h2 id="info-title">How to <span>play.</span></h2>
+      <div class="rules-list">
+        <p><b>01</b><span>Choose a route available at your stop. Bus rolls 1 die, bicycle rolls 3, and car rolls 4. The total is how many stops you move. If short on cash, fares go on your travel tab.</span></p>
+        <p><b>02</b><span>Every move advances one day. Players take turns; after 30 days, all owned stops pay their monthly income.</span></p>
+        <p><b>03</b><span>Stops show their bus, bicycle, or car connections. City hubs connect all three, give a S$5 arrival bonus, and add S$5 monthly income to their owner.</span></p>
+        <p><b>04</b><span>Land on an unclaimed neighbourhood to buy it. Visit another player's stop and pay a small fee.</span></p>
+        <p><b>05</b><span>A rotating City Spotlight rewards arrivals at selected kinds of stops. Its bonus changes each month.</span></p>
+        <p><b>06</b><span>Your run autosaves in this browser. Resume it later from the same device and browser. When time is up, the player with the most cash and neighbourhood value wins.</span></p>
+      </div>
+      <button class="primary-button" data-close="info-modal" type="button"><span>Got it</span><b aria-hidden="true">✓</b></button>
+    </div>
+  </div>
+
+  <div class="modal-backdrop hidden" id="end-modal" role="dialog" aria-modal="true" aria-labelledby="end-title">
+    <div class="modal-card end-card">
+      <div class="modal-top"><span class="modal-mark">✳</span></div>
+      <p class="eyebrow">City run complete</p><h2 id="end-title">The city<br><span>is yours.</span></h2>
+      <p class="modal-copy" id="winner-copy"></p><div class="final-scores" id="final-scores"></div>
+      <button class="primary-button" id="new-voyage-button" type="button"><span>Another city run</span><b aria-hidden="true">↗</b></button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

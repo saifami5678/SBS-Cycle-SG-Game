@@ -1,25 +1,39 @@
-# City Loop SG — Singapore, Your Way
+# Mako SG Momo
 
-An original, browser-playable city-route board game set around Singapore. Explore a high-resolution, interactive 3D city diorama, roll through neighbourhoods inspired by real places, and build a route around the Lion City.
+A Singapore take on the classic Japanese railway board game, played on a 3D map of all 5,210 real bus stops and every MRT station. Start on a bicycle at Orchard, collect Bus, MRT and Cab ride cards, race to each destination and build a business empire by buying shops at the MRT and bus-interchange hubs.
 
-## Play
+**Play:** https://saifami5678.github.io/SBS-Cycle-SG-Game/
 
-Open `index.html` in a modern browser, or publish this repository with GitHub Pages and share the Pages URL. The game is static and needs no server, build step, external assets, or install. The 3D scene is drawn locally on a high-DPI canvas; only the optional web fonts need a network connection.
+## Install it like an app
 
-Drag the 3D map to orbit, scroll to zoom, and use the reset button to restore the camera.
-Active runs autosave in your browser and can be resumed from the setup screen on the same device and site address.
+The game is a Progressive Web App, so it installs straight from the website with no app store:
 
-## Rules
+- **Android (Chrome):** open the link, then tap **Install app** on the title screen (or ⋮ → *Install app*).
+- **iPhone / iPad (Safari):** open the link, tap **Share**, then **Add to Home Screen**.
+- **Windows / Mac / ChromeOS (Chrome or Edge):** open the link, then click **Install app** on the title screen or the install icon in the address bar.
 
-- Choose a city run of 1–10 months. Each month has 30 days, and each player move advances one day.
-- Bus rolls 1 six-sided die, bicycle rolls 3, and car rolls 4. Move the total number of neighbourhood stops.
-- Bus costs S$5, bicycle is free, and car costs S$12.
-- If a player cannot cover a fare, it goes on their travel tab so they can always keep moving.
-- Tap any neighbourhood marker to inspect its local offering, value, monthly income, and available travel routes.
-- Choose only routes connected to your current stop; city hubs connect bus, bicycle, and car.
-- Claim the neighbourhood you land on. Owned neighbourhoods earn monthly income; visiting another player's stop costs a small fee.
-- Landing at a hub gives S$5, and owned hubs earn an extra S$5 each month.
-- A monthly City Spotlight gives a cash bonus for visiting its featured kinds of stops; spotlights rotate between months.
-- At the end, the player with the most cash plus neighbourhood value wins.
+Once installed it opens full-screen with its own icon, and solo games work offline.
 
-The board is designed for local pass-and-play. Autosaves stay in the browser's local storage; clearing browser data or switching browsers/devices/site addresses will not carry them over. Its Singapore setting, game identity, rules, and procedural illustrations are original; no external game assets or engine are required.
+## Play online with friends
+
+1. One player taps **Play online → Host a game** and shares the 5-letter room code, the QR code or the invite link.
+2. Friends open the game on their own phone or laptop, tap **Play online**, enter the code and join.
+3. The host picks the number of players (3–6) and the time frame, then starts. Empty seats are filled with CPU players.
+
+Each player takes their own turn on their own device, and everyone sees the moves live. If someone disconnects, a CPU takes over their seat. Online play needs an internet connection; it connects devices directly (WebRTC via the PeerJS service), and the host's device runs the game.
+
+## Rules in short
+
+- One move per day from 1 April 2027, for 1 week up to 5 months.
+- Bicycle rolls 1 die. Bus, MRT and Cab ride cards roll 2, 3 and 4 dice.
+- Blue squares pay you, red squares cost you, yellow squares give a random card, teal Card Shops sell cards.
+- MRT stations and bus interchanges are hubs with 7–10 shops each, including one shop unique to that area. Shops pay profit every Sunday night; owning every shop at a hub doubles it.
+- The player with the most cash, savings and shop value at the end wins.
+
+## Credits
+
+Bus stop names, codes and positions: Land Transport Authority (LTA DataMall), via the SG Bus Data project. 3D rendering: three.js.
+
+## Also in this repository
+
+The earlier game **City Loop SG** now lives in [`city-loop/`](city-loop/) and is playable at https://saifami5678.github.io/SBS-Cycle-SG-Game/city-loop/
