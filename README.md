@@ -22,6 +22,10 @@ Once installed it opens full-screen with its own icon, and solo games work offli
 
 Each player takes their own turn on their own device, and everyone sees the moves live. If someone disconnects, a CPU takes over their seat. Online play needs an internet connection; it connects devices directly (WebRTC via the PeerJS service), and the host's device runs the game.
 
+## Play logs and replays
+
+Open the menu (☰) during a game and choose **Save play log**, or save it from the final results screen. This saves a small `.sgmlog` file. To watch it later, choose **Watch a replay** on the title screen and open the file. You can pause, play at 1×–8× speed, skip a day back or forward, and drag the bar to any point in the game.
+
 ## Rules in short
 
 - One move per day from 1 April 2027, for 1 week up to 5 months.
