@@ -309,6 +309,10 @@ canvas{image-rendering:pixelated}
 .ga{margin:auto;width:min(360px,calc(100vw - 40px));padding:24px 0;text-align:center;font-size:16px;line-height:1.5}.ga h1{font-family:var(--pix);font-weight:400;font-size:18px;margin:16px 0 8px}
 .ga .btn.primary{width:100%;font-size:20px;padding:16px;margin-top:14px;justify-content:center}.ga ol{list-style:none;padding:0;margin:18px 0;text-align:left}.ga li{display:flex;gap:12px;align-items:center;padding:12px;margin-bottom:8px;background:#0e1a6a;border:2px solid var(--line)}
 .ga li i{font-style:normal;font-family:var(--pix);color:var(--gold);flex:none}.ga svg{width:22px;height:22px;vertical-align:-5px;fill:none;stroke:currentColor;stroke-width:2}.ga .gc{border:2px dashed var(--gold);padding:10px}.ga .gc b{font-family:var(--pix);letter-spacing:3px;color:var(--gold)}.ga .ok{font-size:22px;color:#8ff0a8}
+/* install button: pinned to the bottom edge of the main menu */
+#title .side{padding-bottom:0}
+#installRow{position:sticky;bottom:0;z-index:3;margin:20px -32px 0;padding:12px 32px calc(12px + env(safe-area-inset-bottom));background:#0f1c78;border-top:3px solid var(--edge)}
+@media (max-width:820px){#installRow{margin:20px -20px 0;padding-left:20px;padding-right:20px}}
 #installRow .btn{width:100%;justify-content:center;font-size:18px;padding:13px}
 .ga .btn:disabled{opacity:.6}.ga .gchrome{display:flex;justify-content:center;text-decoration:none;font-size:17px;padding:13px}.ga .gh{margin:20px 0 10px;color:var(--gold)}.ga .gw{justify-content:center;font-size:18px;color:#fff}
 .gskip{margin-top:18px;min-height:44px;background:none;border:0;color:#dfe6ff;font:inherit;text-decoration:underline;cursor:pointer}
@@ -357,7 +361,6 @@ body.replay #minimap{bottom:120px}
     <div class="brand"><div class="mark"><span class="ic"><svg viewBox="0 0 24 24"><rect x="5.5" y="3.5" width="13" height="14" rx="3"/><path d="M5.5 11h13M8 21l2-3.5M16 21l-2-3.5"/><circle cx="9" cy="14.3" r=".9" class="f"/><circle cx="15" cy="14.3" r=".9" class="f"/></svg></span></div>
       <div><h1>Mako <span>SG</span> Momo</h1><small>Bike · Bus · MRT · Cab</small></div></div>
     <p class="lede">Race across Singapore on a board of all 5,210 real bus stops and every MRT station. Start on a bicycle at <b>Orchard</b>, collect Bus, MRT and Cab ride cards, and build a business empire at the hubs.</p>
-    <div id="installRow" class="install" style="display:none"></div>
     <div class="tabs" id="playTabs"><button data-t="solo" class="on">Play here</button><button data-t="online">Play online</button></div>
     <div id="soloPane">
       <div id="setupForm"></div>
@@ -368,6 +371,7 @@ body.replay #minimap{bottom:120px}
     <div id="onlinePane" style="display:none"></div>
     <details class="howto"><summary>How to play</summary><div id="rulesBody"></div></details>
     <div class="credits">Bus stop names, codes and positions: Land Transport Authority (LTA DataMall), via the SG Bus Data project. Stops are placed on a grid close to their real locations; the city, roads and coastline are a stylised illustration. Shop names are fictional.</div>
+    <div id="installRow" class="install" style="display:none"></div>
   </div>
 </div>
 
