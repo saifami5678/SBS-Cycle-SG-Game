@@ -4,15 +4,20 @@ A Singapore take on the classic Japanese railway board game, played on a 3D map 
 
 **Play:** https://saifami5678.github.io/SBS-Cycle-SG-Game/
 
-## Install it like an app
+## Phones: install it from the link
 
-The game is a Progressive Web App, so it installs straight from the website with no app store:
+Open the link on a phone and an install screen appears. There is no app store.
 
-- **Android (Chrome):** open the link, then tap **Install app** on the title screen (or ⋮ → *Install app*).
-- **iPhone / iPad (Safari):** open the link, tap **Share**, then **Add to Home Screen**.
-- **Windows / Mac / ChromeOS (Chrome or Edge):** open the link, then click **Install app** on the title screen or the install icon in the address bar.
+- **Android:** tap **Install app**.
+- **iPhone / iPad (Safari):** tap **Share**, then **Add to Home Screen**.
 
-Once installed it opens full-screen with its own icon, and solo games work offline.
+After that it opens from the home screen, full-screen, and solo games work offline.
+
+## School computers
+
+Nothing to install: open the link in Chrome, Edge, Firefox or Safari and play. If the computer has no usable 3D graphics, the game switches to a light 2D map by itself. On slow computers it lowers the graphics automatically. You can also choose **2D** under Menu → Graphics.
+
+Online rooms may be blocked on school Wi-Fi; pass-and-play on one computer always works. If the site itself is blocked, ask the school's IT staff to allow it.
 
 ## Several players on one laptop
 
