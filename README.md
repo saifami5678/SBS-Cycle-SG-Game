@@ -35,13 +35,14 @@ After the last day, the player with the most **cash, savings and shops** wins.
 
 ## Many ways to play
 
-<img src="docs/menu.jpg" width="100%" alt="The main menu, drawn as an MRT line: Continue, Play solo, Multiplayer, Achievements, Records, Replays, How to play and Settings">
+<img src="docs/menu.jpg" width="100%" alt="The main page: a street in Singapore with four riders, and a menu drawn as an MRT line: Continue, Play solo, Multiplayer, Achievements, Records, Replays, How to play and Settings">
 
 - **Continue:** keep up to **3 saved games**. Every game saves by itself.
 - **Play solo:** you against the computer.
 - **Multiplayer:** on one device, or online with friends.
 - **Achievements:** earn **24**, wear one as a badge beside your name, and pick the ones you want to aim for.
 - **Records:** your best games, wins and stops ridden.
+- **A street at the top** follows the time on your clock, and your players ride in as you choose them. The page is **navy**, or **brown** in Settings.
 
 ## The stops
 
