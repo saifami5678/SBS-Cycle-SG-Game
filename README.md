@@ -2,12 +2,12 @@
   <a href="https://saifami5678.github.io/SBS-Cycle-SG-Game/">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="docs/banner.png">
-      <img src="docs/banner.gif" width="100%" alt="SBS Cycle!, spelled in station tiles on the game board, with a bike, a bus, a train and a cab hopping along them">
+      <img src="docs/banner.webp" width="100%" alt="SBS Cycle! Four riders and a friendly ghost cycle past shophouses, a hawker centre and gardens in Singapore">
     </picture>
   </a>
 </p>
 
-<h3 align="center">A free retro board game on a map of Singapore</h3>
+<h3 align="center">A free board game on a map of Singapore</h3>
 
 <p align="center">
   Ride between real MRT stations and bus stops, <b>reach the goal first</b>, and <b>buy the shops</b> along the way.<br>
@@ -22,16 +22,24 @@
   <a href="https://saifami5678.github.io/SBS-Cycle-SG-Game/get/#download"><img src="docs/btn-file.png" height="60" alt="Download the file"></a>
 </p>
 
-<p align="center"><img src="docs/play.webp" width="860" alt="One turn: roll the dice, look through the routes, ride to the goal and win the prize"></p>
+<p align="center"><img src="docs/play.webp" width="860" alt="Spin the roulette for the first destination, roll the dice, pick a route, ride there and win the prize"></p>
 
 ## One turn
 
-| 1. Roll | 2. Find a route | 3. Ride there | 4. Buy shops |
+| 1. Spin | 2. Find a route | 3. Ride there | 4. Buy shops |
 |:---:|:---:|:---:|:---:|
-| <img src="docs/turn-1.jpg" width="200" alt="Choosing the bicycle, bus, MRT or cab"> | <img src="docs/turn-2.jpg" width="200" alt="A route shown on the map with Go here and Cancel buttons"> | <img src="docs/turn-3.jpg" width="200" alt="A bus riding from stop to stop"> | <img src="docs/turn-4.jpg" width="200" alt="The list of shops for sale at a station"> |
-| **More dice** with a Bus, MRT or Cab card | Press **Find routes**, then **Go here** or **Cancel** | Or steer with the **arrow keys** or the pad | They pay you **every Sunday night** |
+| <img src="docs/turn-1.jpg" width="200" alt="The roulette that picks the first destination"> | <img src="docs/turn-2.jpg" width="200" alt="A route shown on the map with Go here and Cancel buttons"> | <img src="docs/turn-3.jpg" width="200" alt="A bus riding from stop to stop"> | <img src="docs/turn-4.jpg" width="200" alt="The list of shops for sale at a station"> |
+| The **roulette** picks the first destination | Roll the dice, press **Find routes**, then **Go here** or **Cancel** | Or steer with the **arrow keys** or the pad | They pay you **every Sunday night** |
 
-After the last day, the player with the most **cash, savings and shops** wins.
+**Bus, MRT and Cab cards** roll more dice than the bicycle. After the last day, the player with the most **cash, savings and shops** wins.
+
+## Meet Vanda
+
+<img src="docs/vanda.png" align="right" width="150" alt="Vanda, a bus captain with an orchid on her cap">
+
+**Vanda is your bus captain.** She shows new players around, and at every stop she tells you **what you are granted** or what it costs. Each kind of news has its own calm colour, so you know it at a glance.
+
+<br clear="right">
 
 ## Many ways to play
 
@@ -42,7 +50,8 @@ After the last day, the player with the most **cash, savings and shops** wins.
 - **Multiplayer:** on one device, or online with friends.
 - **Achievements:** earn **24**, wear one as a badge beside your name, and pick the ones you want to aim for.
 - **Records:** your best games, wins and stops ridden.
-- **A street at the top** follows the time on your clock, and your players ride in as you choose them. The page is **navy**, or **brown** in Settings.
+- **A living street** rolls by at the top. Its light follows the time on your clock, and your players ride in as you choose them.
+- **Settings:** a **navy** or **brown** page, and a **smooth** or **retro** look.
 
 ## The stops
 
@@ -54,7 +63,7 @@ After the last day, the player with the most **cash, savings and shops** wins.
 | <img src="docs/tile-gift.png" width="34" alt="?"> | **Lucky Card** | You get a free random card. |
 | <img src="docs/tile-shop.png" width="34" alt="C"> | **Card Shop** | You can buy cards. |
 
-**Tap any stop once** to read about it. And watch out for the **Suay Ghost**: when someone reaches the goal, it follows whoever is farthest away. **Ride over another player and it jumps to them at once.** Avoid everyone and it stays with you.
+**Zoom in** and the station names appear. **Tap any stop once** to read about it. And watch out for the **Suay Ghost**: when someone reaches the goal, it follows whoever is farthest away. **Ride over another player and it jumps to them at once.** Avoid everyone and it stays with you.
 
 ## The map
 

@@ -3,47 +3,47 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Get SBS Cycle!, a free retro board game</title>
+<title>Get SBS Cycle!, a free board game</title>
 <meta name="description" content="Race across Singapore between real MRT stations and bus stops, buy shops and beat your friends. Free, no ads, no sign-up.">
-<meta property="og:title" content="SBS Cycle!"><meta property="og:description" content="A free retro board game across Singapore. Play solo, on one device, or online with friends.">
+<meta property="og:title" content="SBS Cycle!"><meta property="og:description" content="A free board game across Singapore. Play solo, on one device, or online with friends.">
 <meta property="og:image" content="https://saifami5678.github.io/SBS-Cycle-SG-Game/shots/cover.png"><meta property="og:url" content="https://saifami5678.github.io/SBS-Cycle-SG-Game/get/"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1a2d50">
 <link rel="icon" type="image/png" href="../icons/icon-192.png">
 <style>
-@font-face{font-family:Dot;src:url(dot.woff2) format("woff2");font-display:swap}
-@font-face{font-family:Pix;src:url(pix.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Maru;font-weight:100 600;src:url(maru-500.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Maru;font-weight:700 900;src:url(maru-800.woff2) format("woff2");font-display:swap}
 *{box-sizing:border-box}
-html{background:#14223d;color:#fff;font:17px/1.6 Dot,ui-monospace,Menlo,Consolas,monospace;-webkit-text-size-adjust:100%}
-body{margin:0;background:linear-gradient(#1a2d50,#14223d 900px)}
+html{background:#14223d;color:#fff;font:17px/1.6 Maru,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+body{margin:0;background:#14223d url(street.jpg) top center/auto 300px repeat-x;padding-top:230px}
 a{color:#f0cd85}
 .wrap{max-width:980px;margin:0 auto;padding:28px 18px 60px}
-.panel{background:linear-gradient(180deg,#264270,#1c3056);border:3px solid #fff;box-shadow:0 0 0 3px #0c1629,6px 6px 0 3px rgba(0,0,0,.45)}
+.panel{background:linear-gradient(180deg,#2d4c7c,#213a63);border:2px solid #f3ecdc;border-radius:16px;box-shadow:0 8px 24px rgba(6,12,28,.35)}
 .top{display:grid;grid-template-columns:112px 1fr;gap:20px;align-items:center;padding:22px}
-.top img{width:112px;height:112px;image-rendering:pixelated;border:3px solid #fff}
-h1{font:400 clamp(17px,4.4vw,30px)/1.35 Pix,Dot,monospace;margin:0 0 6px}h1 span{color:#ff4b62}
+.top img{width:112px;height:112px;border-radius:22%}
+h1{font:800 clamp(28px,6vw,44px)/1.15 Maru,system-ui,sans-serif;margin:0 0 6px}h1 span{color:#f0cd85}
 .top p{margin:0;color:#d3ddef}
 .cta{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:10px 12px;text-align:center;text-decoration:none;color:#fff;background:#30508a;border:3px solid #fff;box-shadow:inset -3px -3px 0 #1d3258;font:inherit;font-size:18px;line-height:1.2;cursor:pointer}
-.btn.red{background:#8d5c38;box-shadow:inset -3px -3px 0 #5c3a20}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:10px 12px;text-align:center;text-decoration:none;color:#fff;background:#30508a;border:2px solid rgba(255,255,255,.62);border-radius:12px;box-shadow:0 3px 0 #1d3258;font:inherit;font-weight:700;font-size:18px;line-height:1.2;cursor:pointer}
+.btn.red{background:#b5603e;box-shadow:0 3px 0 #874327}
 .btn:hover{filter:brightness(1.12)}.btn:focus-visible,summary:focus-visible{outline:3px solid #f0cd85;outline-offset:3px}
 .facts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 22px;margin:0;padding:0;list-style:none;color:#f0cd85}
-h2{font:400 15px/1.5 Pix,Dot,monospace;color:#f0cd85;margin:38px 0 14px}
+h2{font:800 23px/1.4 Maru,system-ui,sans-serif;color:#f0cd85;margin:38px 0 14px}
 .shots{display:grid;grid-template-columns:1.68fr 1fr 1fr;gap:14px;align-items:start}.shots a:nth-child(1){grid-area:1/1}.shots a:nth-child(2){grid-area:2/1}.shots a:nth-child(3){grid-area:1/2/3/3}.shots a:nth-child(4){grid-area:1/3/3/4}
-.shots a{display:block;border:3px solid #fff;box-shadow:0 0 0 3px #0c1629;line-height:0}.shots img{width:100%;height:auto}
+.shots a{display:block;border:2px solid #f3ecdc;border-radius:14px;overflow:hidden;box-shadow:0 6px 18px rgba(6,12,28,.35);line-height:0}.shots img{width:100%;height:auto}
 .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .cols>div{padding:14px 16px}.cols b{color:#f0cd85}.cols p{margin:4px 0 0}
 details{padding:12px 16px;margin:0 0 12px}summary{cursor:pointer;font-size:18px}details[open] summary{color:#f0cd85}ol{margin:8px 0 4px;padding-left:26px}
 .share{display:flex;gap:18px;align-items:center;padding:16px;flex-wrap:wrap}.share img{width:148px;height:148px;image-rendering:pixelated;background:#fff;padding:8px}.share div{flex:1 1 260px}.share .btn{margin-top:10px}
 footer{margin-top:40px;color:#bfcce3;font-size:14.5px}
-@media(max-width:760px){.shots{grid-template-columns:1fr 1fr}.shots a:nth-child(n){grid-area:auto}.shots a:nth-child(-n+2){grid-column:1/-1}.cols{grid-template-columns:1fr}.cta{grid-template-columns:1fr}.top{grid-template-columns:76px 1fr;gap:14px;padding:16px}.top img{width:76px;height:76px}.wrap{padding-top:16px}}
+@media(max-width:760px){body{background-size:auto 210px;padding-top:150px}.shots{grid-template-columns:1fr 1fr}.shots a:nth-child(n){grid-area:auto}.shots a:nth-child(-n+2){grid-column:1/-1}.cols{grid-template-columns:1fr}.cta{grid-template-columns:1fr}.top{grid-template-columns:76px 1fr;gap:14px;padding:16px}.top img{width:76px;height:76px}.wrap{padding-top:16px}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header class="top panel">
     <img src="../icons/icon-192.png" alt="">
-    <div><h1>SBS <span>Cycle!</span></h1><p>A retro board game across Singapore</p></div>
-    <ul class="facts"><li>Free</li><li>No ads</li><li>No sign-up</li><li>About 2 MB</li><li>Works offline</li></ul>
+    <div><h1>SBS <span>Cycle!</span></h1><p>A board game across Singapore</p></div>
+    <ul class="facts"><li>Free</li><li>No ads</li><li>No sign-up</li><li>About 3 MB</li><li>Works offline</li></ul>
     <div class="cta">
       <a class="btn red" href="../?install=1">Install the app</a>
       <a class="btn" href="../">Play in the browser</a>
@@ -53,8 +53,8 @@ footer{margin-top:40px;color:#bfcce3;font-size:14.5px}
 
   <h2>Screenshots</h2>
   <div class="shots">
-    <a href="../shots/menu.jpg"><img src="../shots/menu.jpg" width="1280" height="720" alt="The main menu, drawn as an MRT line"></a>
-    <a href="../shots/play.jpg"><img src="../shots/play.jpg" width="1280" height="720" alt="Choosing how to travel from Orchard, on a laptop"></a>
+    <a href="../shots/menu.jpg"><img src="../shots/menu.jpg" width="1280" height="720" alt="The main page: a street in Singapore above a menu drawn as an MRT line"></a>
+    <a href="../shots/roulette.jpg"><img src="../shots/roulette.jpg" width="1280" height="720" alt="Vanda, the guide, and the roulette that picks the first destination"></a>
     <a href="../shots/phone1.jpg"><img src="../shots/phone1.jpg" width="780" height="1500" alt="The game on a phone"></a>
     <a href="../shots/phone2.jpg"><img src="../shots/phone2.jpg" width="780" height="1500" alt="Details of a stop on a phone"></a>
   </div>
@@ -76,13 +76,13 @@ footer{margin-top:40px;color:#bfcce3;font-size:14.5px}
   <h2>Share it</h2>
   <div class="share panel"><img src="qr.png" alt="QR code for this page"><div><p style="margin:0">Friends can scan this code, or open<br><b>saifami5678.github.io/SBS-Cycle-SG-Game/get</b></p><button class="btn" id="share" type="button">Copy the link</button></div></div>
 
-  <footer>Bus stop names, codes and positions: Land Transport Authority (LTA DataMall), via the SG Bus Data project. The city, roads and coastline are a stylised illustration, and shop names are fictional. This is a fan-made hobby game with no link to any transport operator. <a href="https://github.com/saifami5678/SBS-Cycle-SG-Game">Source on GitHub</a></footer>
+  <footer>Bus stop names, codes and positions: Land Transport Authority (LTA DataMall), via the SG Bus Data project. The city, roads and coastline are a stylised illustration, and shop names are fictional. This is a fan-made hobby game with no link to any transport operator. <a href="https://github.com/saifami5678/SBS-Cycle-SG-Game">GitHub page</a></footer>
 </div>
 <script>
 var ua=navigator.userAgent,id=/iphone|ipad|ipod/i.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)?'ios':/android/i.test(ua)?'android':'pc';document.getElementById(id).open=true;
 if(location.hash==='#download'){history.replaceState(null,'',location.pathname);document.getElementById('dl').click()}
 var b=document.getElementById('share'),u='https://saifami5678.github.io/SBS-Cycle-SG-Game/get/';if(navigator.share)b.textContent='Share';
-b.onclick=function(){if(navigator.share){navigator.share({title:'SBS Cycle!',text:'A free retro board game across Singapore',url:u}).catch(function(){});return}navigator.clipboard.writeText(u).then(function(){b.textContent='Copied!'}).catch(function(){prompt('Copy this link',u)})};
+b.onclick=function(){if(navigator.share){navigator.share({title:'SBS Cycle!',text:'A free board game across Singapore',url:u}).catch(function(){});return}navigator.clipboard.writeText(u).then(function(){b.textContent='Copied!'}).catch(function(){prompt('Copy this link',u)})};
 </script>
 </body>
 </html>
