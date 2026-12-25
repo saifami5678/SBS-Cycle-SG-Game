@@ -2,7 +2,7 @@
   <a href="https://saifami5678.github.io/SBS-Cycle-SG-Game/">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="docs/banner.png">
-      <img src="docs/banner.gif" width="100%" alt="Mako SG Momo, spelled in station tiles on the game board, with a bike, a bus, a train and a cab hopping along them">
+      <img src="docs/banner.gif" width="100%" alt="SBS Cycle!, spelled in station tiles on the game board, with a bike, a bus, a train and a cab hopping along them">
     </picture>
   </a>
 </p>
@@ -33,6 +33,16 @@
 
 After the last day, the player with the most **cash, savings and shops** wins.
 
+## Many ways to play
+
+<img src="docs/menu.jpg" width="100%" alt="The main menu, drawn as an MRT line: Continue, Play solo, Multiplayer, Achievements, Records, Replays, How to play and Settings">
+
+- **Continue:** keep up to **3 saved games**. Every game saves by itself.
+- **Play solo:** you against the computer.
+- **Multiplayer:** on one device, or online with friends.
+- **Achievements:** earn **24**, wear one as a badge beside your name, and pick the ones you want to aim for.
+- **Records:** your best games, wins and stops ridden.
+
 ## The stops
 
 | | Stop | What happens |
@@ -53,8 +63,8 @@ After the last day, the player with the most **cash, savings and shops** wins.
 
 ## Play with friends
 
-- **On one device:** choose how many people are playing and pass it around.
-- **Online:** press **Play online**, then **Host a game**, and share the 5-letter room code.
+- **On one device:** choose **Multiplayer**, then **This device**, and pass it around.
+- **Online:** choose **Multiplayer**, then **Online**, press **Host a game** and share the 5-letter room code.
 - **3 to 6 players.** The computer plays the empty seats.
 
 ## Install it
@@ -93,7 +103,7 @@ The app **updates by itself** the next time you open it with internet.
 <summary><b>Save a game and watch it again</b></summary>
 <br>
 
-Open the menu during a game and choose **Save play log**. Later, choose **Watch a replay** on the title screen and open the file.
+Open the menu during a game and choose **Save play log**. Later, choose **Replays** in the main menu and open the file.
 
 </details>
 
