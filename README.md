@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://saifami5678.github.io/SBS-Cycle-SG-Game/"><img src="docs/btn-play.png" height="56" alt="Play now"></a>&nbsp;
   <a href="https://saifami5678.github.io/SBS-Cycle-SG-Game/get/"><img src="docs/btn-get.png" height="56" alt="Install the app"></a>&nbsp;
-  <a href="https://github.com/saifami5678/SBS-Cycle-SG-Game/releases/latest"><img src="docs/btn-file.png" height="56" alt="Download the file"></a>
+  <a href="https://saifami5678.github.io/SBS-Cycle-SG-Game/get/#download"><img src="docs/btn-file.png" height="56" alt="Download the file"></a>
 </p>
 
 <p align="center"><b>Free · No ads · No sign-up · Works offline</b><br>Phones, tablets, laptops and school computers</p>
@@ -13,6 +13,13 @@ Start on a **bicycle at Orchard**. Collect Bus, MRT and Cab cards, **race to eac
 | Choose how to travel | Find a route and pick where to land |
 |:---:|:---:|
 | ![Choosing how to travel from Orchard](shots/play.jpg) | ![Looking through routes](shots/routes.jpg) |
+
+## New in version 6
+
+- **New street map:** 559 stops instead of 5,356, on uneven blocks that no longer look like a grid.
+- **Find routes:** look through the best places to land, one at a time.
+- **Stop details:** tap once to read, then choose or cancel. Only hubs show their names.
+- **Bigger characters** and stations.
 
 ## How to play
 
@@ -58,7 +65,7 @@ Open the [**download page**](https://saifami5678.github.io/SBS-Cycle-SG-Game/get
 
 <details><summary><b>School computers</b></summary>
 
-Nothing to install: just open the link. Without 3D graphics, the game switches to a light 2D map. If the site is blocked, [download the file](https://github.com/saifami5678/SBS-Cycle-SG-Game/releases/latest) at home and open it in Chrome or Edge. Online rooms may be blocked on school Wi-Fi, but everything else works offline.
+Nothing to install: just open the link. Without 3D graphics, the game switches to a light 2D map. If the site is blocked, [download the file](https://saifami5678.github.io/SBS-Cycle-SG-Game/get/#download) at home and open it in Chrome or Edge. Online rooms may be blocked on school Wi-Fi, but everything else works offline.
 
 </details>
 

@@ -47,7 +47,7 @@ footer{margin-top:40px;color:#aab6f2;font-size:14.5px}
     <div class="cta">
       <a class="btn red" href="../?install=1">Install the app</a>
       <a class="btn" href="../">Play in the browser</a>
-      <a class="btn" href="https://github.com/saifami5678/SBS-Cycle-SG-Game/releases/latest/download/Mako-SG-Momo.html">Download the file</a>
+      <a class="btn" id="dl" href="../downloads/Mako-SG-Momo.html" download="Mako SG Momo.html">Download the file</a>
     </div>
   </header>
 
@@ -80,6 +80,7 @@ footer{margin-top:40px;color:#aab6f2;font-size:14.5px}
 </div>
 <script>
 var ua=navigator.userAgent,id=/iphone|ipad|ipod/i.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)?'ios':/android/i.test(ua)?'android':'pc';document.getElementById(id).open=true;
+if(location.hash==='#download'){history.replaceState(null,'',location.pathname);document.getElementById('dl').click()}
 var b=document.getElementById('share'),u='https://saifami5678.github.io/SBS-Cycle-SG-Game/get/';if(navigator.share)b.textContent='Share';
 b.onclick=function(){if(navigator.share){navigator.share({title:'Mako SG Momo',text:'A free retro board game across Singapore',url:u}).catch(function(){});return}navigator.clipboard.writeText(u).then(function(){b.textContent='Copied!'}).catch(function(){prompt('Copy this link',u)})};
 </script>
