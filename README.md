@@ -43,7 +43,7 @@ After the last day, the player with the most **cash, savings and shops** wins.
 | <img src="docs/tile-gift.png" width="34" alt="?"> | **Lucky Card** | You get a free random card. |
 | <img src="docs/tile-shop.png" width="34" alt="C"> | **Card Shop** | You can buy cards. |
 
-**Tap any stop once** to read about it. And watch out for the **Suay Ghost**: when someone reaches the goal, it follows whoever is farthest away.
+**Tap any stop once** to read about it. And watch out for the **Suay Ghost**: when someone reaches the goal, it follows whoever is farthest away. **Ride over another player and it jumps to them at once.** Avoid everyone and it stays with you.
 
 ## The map
 
