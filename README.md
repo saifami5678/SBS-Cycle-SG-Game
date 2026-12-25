@@ -1,82 +1,104 @@
-<p align="center"><a href="https://saifami5678.github.io/SBS-Cycle-SG-Game/"><img src="docs/banner.jpg" alt="Mako SG Momo: a free retro board game across Singapore"></a></p>
-
 <p align="center">
-  <a href="https://saifami5678.github.io/SBS-Cycle-SG-Game/"><img src="docs/btn-play.png" height="56" alt="Play now"></a>&nbsp;
-  <a href="https://saifami5678.github.io/SBS-Cycle-SG-Game/get/"><img src="docs/btn-get.png" height="56" alt="Install the app"></a>&nbsp;
-  <a href="https://saifami5678.github.io/SBS-Cycle-SG-Game/get/#download"><img src="docs/btn-file.png" height="56" alt="Download the file"></a>
+  <a href="https://saifami5678.github.io/SBS-Cycle-SG-Game/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="docs/banner.png">
+      <img src="docs/banner.gif" width="100%" alt="Mako SG Momo, spelled in station tiles on the game board, with a bike, a bus, a train and a cab hopping along them">
+    </picture>
+  </a>
 </p>
 
-<p align="center"><b>Free · No ads · No sign-up · Works offline</b><br>Phones, tablets, laptops and school computers</p>
+<h3 align="center">A free retro board game on a map of Singapore</h3>
 
-Start on a **bicycle at Orchard**. Collect Bus, MRT and Cab cards, **race to each destination**, and **buy shops** at the MRT stations and bus interchanges. The richest player at the end wins.
+<p align="center">
+  Ride between real MRT stations and bus stops, <b>reach the goal first</b>, and <b>buy the shops</b> along the way.<br>
+  Play on a phone, a laptop or a school computer. <b>No ads, no sign-up.</b>
+</p>
 
-| Choose how to travel | Find a route and pick where to land |
-|:---:|:---:|
-| ![Choosing how to travel from Orchard](shots/play.jpg) | ![Looking through routes](shots/routes.jpg) |
+<p align="center">
+  <a href="https://saifami5678.github.io/SBS-Cycle-SG-Game/"><img src="docs/btn-play.png" height="60" alt="Play now"></a>
+  &nbsp;
+  <a href="https://saifami5678.github.io/SBS-Cycle-SG-Game/get/"><img src="docs/btn-get.png" height="60" alt="Install the app"></a>
+  &nbsp;
+  <a href="https://saifami5678.github.io/SBS-Cycle-SG-Game/get/#download"><img src="docs/btn-file.png" height="60" alt="Download the file"></a>
+</p>
 
-## New in version 6
+<p align="center"><img src="docs/play.webp" width="860" alt="One turn: roll the dice, look through the routes, ride to the goal and win the prize"></p>
 
-- **New street map:** 559 stops instead of 5,356, on uneven blocks that no longer look like a grid.
-- **Find routes:** look through the best places to land, one at a time.
-- **Stop details:** tap once to read, then choose or cancel. Only hubs show their names.
-- **Bigger characters** and stations.
+## One turn
 
-## How to play
+| 1. Roll | 2. Find a route | 3. Ride there | 4. Buy shops |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/turn-1.jpg" width="200" alt="Choosing the bicycle, bus, MRT or cab"> | <img src="docs/turn-2.jpg" width="200" alt="A route shown on the map with Go here and Cancel buttons"> | <img src="docs/turn-3.jpg" width="200" alt="A bus riding from stop to stop"> | <img src="docs/turn-4.jpg" width="200" alt="The list of shops for sale at a station"> |
+| **More dice** with a Bus, MRT or Cab card | Press **Find routes**, then **Go here** or **Cancel** | Or steer with the **arrow keys** or the pad | They pay you **every Sunday night** |
 
-1. **Roll.** Bicycle rolls 1 die, Bus 2, MRT 3, Cab 4.
-2. **Move.** Every road runs up, down, left or right. Use the arrow keys or the on-screen pad.
-3. **Not sure where to go?** Press **Find routes**, look through the choices, then press **Go here** or **Cancel**.
-4. **Curious about a stop?** Tap it once to see its details.
+After the last day, the player with the most **cash, savings and shops** wins.
 
-| Stop | What happens |
+## The stops
+
+| | Stop | What happens |
+|:---:|---|---|
+| <img src="docs/tile-hub.png" width="34" alt="M"> <img src="docs/tile-bus.png" width="34" alt="B"> | **MRT station or bus interchange** | Buy shops. Own every shop there and the **profit doubles**. |
+| <img src="docs/tile-plus.png" width="34" alt="+"> | **Plus** | You earn money. |
+| <img src="docs/tile-minus.png" width="34" alt="−"> | **Minus** | You lose money. |
+| <img src="docs/tile-gift.png" width="34" alt="?"> | **Lucky Card** | You get a free random card. |
+| <img src="docs/tile-shop.png" width="34" alt="C"> | **Card Shop** | You can buy cards. |
+
+**Tap any stop once** to read about it. And watch out for the **Suay Ghost**: when someone reaches the goal, it follows whoever is farthest away.
+
+## The map
+
+<img src="docs/map.jpg" width="100%" alt="The whole island with its 37 regions, roads and MRT lines">
+
+**559 stops in 37 regions.** Each region has its own look: red shophouses in Chinatown, flats with orange roofs in Tampines, cranes at the port, planes at Changi and farms in Kranji.
+
+## Play with friends
+
+- **On one device:** choose how many people are playing and pass it around.
+- **Online:** press **Play online**, then **Host a game**, and share the 5-letter room code.
+- **3 to 6 players.** The computer plays the empty seats.
+
+## Install it
+
+| Phone or tablet | Laptop |
 |---|---|
-| **M / B** hub | Buy shops. They pay you every Sunday night, and double if you own them all. |
-| **+** blue | Earn money |
-| **−** red | Lose money |
-| **?** yellow | Get a free random card |
-| **C** teal | Buy cards |
+| **Android:** open the [download page](https://saifami5678.github.io/SBS-Cycle-SG-Game/get/) and press **Install the app**. | Open the [download page](https://saifami5678.github.io/SBS-Cycle-SG-Game/get/) in **Chrome or Edge** and press **Install the app**. |
+| **iPhone or iPad:** open the [game](https://saifami5678.github.io/SBS-Cycle-SG-Game/) in Safari, tap **Share**, then **Add to Home Screen**. | **School computer?** Nothing to install, just [open the game](https://saifami5678.github.io/SBS-Cycle-SG-Game/). |
 
-**Watch out for the Suay Ghost.** It follows whoever is farthest away when someone reaches the goal.
+The app **updates by itself** the next time you open it with internet.
 
-<details><summary><b>Keyboard keys</b></summary>
+<details>
+<summary><b>The site is blocked at school</b></summary>
+<br>
 
-| Key | Action |
+[Download the file](https://saifami5678.github.io/SBS-Cycle-SG-Game/get/#download) at home, copy it to a USB stick and open it in Chrome or Edge. Online rooms need internet; everything else works without it. Computers without 3D graphics get a light 2D map by themselves.
+
+</details>
+
+<details>
+<summary><b>Keyboard keys</b></summary>
+<br>
+
+| Key | What it does |
 |---|---|
-| Arrow keys or WASD | Move |
+| Arrow keys or WASD | Move one stop |
 | Space, B, T, C | Bicycle, Bus, MRT, Cab |
 | F | Find routes |
 | K | Cards |
 | M | Whole island |
-| Enter, Esc | Choose, cancel or menu |
+| Enter, Esc | Choose, cancel |
 
 </details>
 
-## Play with friends
+<details>
+<summary><b>Save a game and watch it again</b></summary>
+<br>
 
-- **One device:** choose how many people are playing, and pass it around.
-- **Online:** press **Play online**, then **Host a game**, and share the 5-letter room code.
-- **3 to 6 players.** The computer fills the empty seats.
-
-## Install it
-
-Open the [**download page**](https://saifami5678.github.io/SBS-Cycle-SG-Game/get/) and press **Install the app**. On iPhone, open the game in Safari, tap **Share**, then **Add to Home Screen**.
-
-**Updates arrive by themselves** the next time you open the app with internet.
-
-<details><summary><b>School computers</b></summary>
-
-Nothing to install: just open the link. Without 3D graphics, the game switches to a light 2D map. If the site is blocked, [download the file](https://saifami5678.github.io/SBS-Cycle-SG-Game/get/#download) at home and open it in Chrome or Edge. Online rooms may be blocked on school Wi-Fi, but everything else works offline.
-
-</details>
-
-<details><summary><b>Save and replay a game</b></summary>
-
-Open the menu during a game and choose **Save play log**. To watch it later, choose **Watch a replay** on the title screen. Logs from before version 6 don't fit the new map.
+Open the menu during a game and choose **Save play log**. Later, choose **Watch a replay** on the title screen and open the file.
 
 </details>
 
 ## Credits
 
-Bus stop names, codes and positions: Land Transport Authority (LTA DataMall), via the SG Bus Data project. The city, roads and coastline are a stylised illustration, and shop names are fictional. 3D: three.js. Online play: PeerJS. This is a fan-made hobby game with no link to any transport operator.
+Bus stop names, codes and positions come from the Land Transport Authority (LTA DataMall), through the SG Bus Data project. The city is a stylised drawing and the shop names are made up. 3D by three.js, online play by PeerJS. This is a hobby game with no link to any transport operator.
 
-Also here: the earlier game [**City Loop SG**](https://saifami5678.github.io/SBS-Cycle-SG-Game/city-loop/).
+The earlier game in this repository, [City Loop SG](https://saifami5678.github.io/SBS-Cycle-SG-Game/city-loop/), can still be played.
