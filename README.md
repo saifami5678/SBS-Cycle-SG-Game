@@ -22,21 +22,41 @@
   <a href="https://saifami5678.github.io/SBS-Cycle-SG-Game/get/#download"><img src="docs/btn-file.png" height="60" alt="Download the file"></a>
 </p>
 
-<p align="center"><img src="docs/play.webp" width="860" alt="Spin the roulette for the first destination, roll the dice, pick a route, ride there and win the prize"></p>
+<p align="center"><img src="docs/play.webp" width="860" alt="Throw the dice, pick a route, ride to the festival house and win the prize; then the arrivals board shows the next destination"></p>
 
 ## One turn
 
 | 1. Spin | 2. Find a route | 3. Ride there | 4. Buy shops |
 |:---:|:---:|:---:|:---:|
 | <img src="docs/turn-1.jpg" width="200" alt="The roulette that picks the first destination"> | <img src="docs/turn-2.jpg" width="200" alt="A route shown on the map with Go here and Cancel buttons"> | <img src="docs/turn-3.jpg" width="200" alt="A bus riding from stop to stop"> | <img src="docs/turn-4.jpg" width="200" alt="The list of shops for sale at a station"> |
-| The **roulette** picks the first destination | Roll the dice, press **Find routes**, and the places you can reach **blink upwards** | Or steer with the **arrow keys** or the pad | They pay you **every Sunday night** |
+| The **roulette** picks the first destination, and a **festival house** pops up there | Throw the dice, press **Find routes**, and the places you can reach **blink upwards** | Or steer with the **arrow keys** or the pad | They pay you **every Sunday night** |
 
 **Bus, MRT and Cab cards** roll more dice than the bicycle. Every game ends on **New Year's Eve**, and the player with the most **cash, savings and shops** wins.
+
+## Reach the festival house
+
+<img src="docs/goal.jpg" width="100%" alt="A rider in front of a big festival house with flags and balloons, under the letters GOAL! and a prize of S$700K">
+
+**The destination is a big festival house that pops out of the map**, with flags, balloons and rays of light. It grows when you zoom out, so you can always spot it.
+
+- **Arrive first** and you get fireworks and the prize. Then the **arrivals board** flips its letters to the next destination.
+- **The Suay Ghost** flies to whoever is farthest away.
+- When the sign at the top starts to glow, **one good throw** can take you there.
+
+## Something to play at every stop
+
+| Slot machines | Dice duel | Coin rain |
+|:---:|:---:|:---:|
+| <img src="docs/fun-1.jpg" width="270" alt="A slot machine at a Plus stop with amounts of money on its reel"> | <img src="docs/fun-2.jpg" width="270" alt="Two players throw a die against each other"> | <img src="docs/fun-3.jpg" width="270" alt="Catching coins in the basket of a bicycle"> |
+| **Plus, Minus and Lucky Card stops:** press **Stop!** and see where the reel ends. One place is a **jackpot** | **Stop where somebody else is** and you both throw a die for the stake | **Sometimes it rains coins:** catch them in your basket, and keep away from the durians |
+
+**Hold a button to shake the dice**, and let go to throw them.
 
 ## Shops, land and prizes
 
 - **Shops start at S$100K** and pay **50% or more of their price every Sunday night**. In the city they pay up to 122%.
 - **The most expensive ones cost billions**, such as the Sky Garden Resort at Bayfront. **Land** pays only 2 to 5%, but the Suay Ghost cannot spend it.
+- **Little houses in your colour** grow on every hub where you own something.
 - **A hub jumps** on the map when you can afford everything that is for sale there. Own the whole hub and its profit doubles, and you can **renovate** its shops: twice the value and twice the profit.
 - **Ten helpers** wait at certain hubs. Own the whole hub and they work for you, such as an architect who makes renovating cheaper.
 - **The first destination pays S$700K**, and every next one pays **1.4 times** as much as the one before, up to S$1B. Reach **two or more in a row** and you get 25% on top, then 50%, 100% and more.
@@ -81,7 +101,7 @@
 - **Your own time frame:** pick the first day, from one day to **12 months** before New Year's Eve, or press a quick choice.
 - **Game settings:** computer level, money and cards at the start, a head start for people, the Suay Ghost and surprises. Everything is ready to play without touching them.
 - **Multiplayer:** on one device, or online with friends.
-- **Achievements:** earn **28**, wear one as a badge beside your name, and pick the ones you want to aim for.
+- **Achievements:** earn **30**, wear one as a badge beside your name, and pick the ones you want to aim for.
 - **Records:** your best games, wins, stops ridden and the time each game took.
 - **How to play:** the rules, the **card catalogue** and all special days.
 - **A living street** rolls by at the top. Its light follows the time on your clock, and your players ride in as you choose them.
@@ -93,9 +113,9 @@
 | | Stop | What happens |
 |:---:|---|---|
 | <img src="docs/tile-hub.png" width="34" alt="M"> <img src="docs/tile-bus.png" width="34" alt="B"> | **MRT station or bus interchange** | Buy shops. Own every shop there and the **profit doubles**. |
-| <img src="docs/tile-plus.png" width="34" alt="+"> | **Plus** | You earn money. |
-| <img src="docs/tile-minus.png" width="34" alt="−"> | **Minus** | You lose money. |
-| <img src="docs/tile-gift.png" width="34" alt="?"> | **Lucky Card** | You get a free random card. |
+| <img src="docs/tile-plus.png" width="34" alt="+"> | **Plus** | A slot machine decides how much you earn. |
+| <img src="docs/tile-minus.png" width="34" alt="−"> | **Minus** | A slot machine decides how much you pay. With luck, nothing. |
+| <img src="docs/tile-gift.png" width="34" alt="?"> | **Lucky Card** | The reel stops at a free card. |
 | <img src="docs/tile-shop.png" width="34" alt="C"> | **Card Shop** | You can buy cards, and sell the ones you do not need. |
 
 **Zoom in** and the station names appear. **Tap any stop once** to read about it. And watch out for the **Suay Ghost**: when someone reaches the goal, it follows whoever is farthest away. **Ride over another player and it jumps to them at once.** Avoid everyone and it stays with you. Keep it too long and it may put on a crown and become **the King**, which takes much more.
