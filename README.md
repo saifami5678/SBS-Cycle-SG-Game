@@ -11,7 +11,7 @@
 
 <p align="center">
   Ride between real MRT stations and bus stops, <b>reach the goal first</b>, and <b>buy the shops</b> along the way.<br>
-  Play on a phone, a laptop or a school computer. <b>No ads, no sign-up.</b>
+  Play on a phone, a laptop or a school computer. <b>No ads, no sign-up needed.</b>
 </p>
 
 <p align="center">
@@ -29,9 +29,16 @@
 | 1. Spin | 2. Find a route | 3. Ride there | 4. Buy shops |
 |:---:|:---:|:---:|:---:|
 | <img src="docs/turn-1.jpg" width="200" alt="The roulette that picks the first destination"> | <img src="docs/turn-2.jpg" width="200" alt="A route shown on the map with Go here and Cancel buttons"> | <img src="docs/turn-3.jpg" width="200" alt="A bus riding from stop to stop"> | <img src="docs/turn-4.jpg" width="200" alt="The list of shops for sale at a station"> |
-| The **roulette** picks the first destination | Roll the dice, press **Find routes**, then **Go here** or **Cancel** | Or steer with the **arrow keys** or the pad | They pay you **every Sunday night** |
+| The **roulette** picks the first destination | Roll the dice, press **Find routes**, and the places you can reach **blink upwards** | Or steer with the **arrow keys** or the pad | They pay you **every Sunday night** |
 
 **Bus, MRT and Cab cards** roll more dice than the bicycle. After the last day, the player with the most **cash, savings and shops** wins.
+
+## Shops, land and prizes
+
+- **Shops start at S$100K** and pay **50% or more of their price every Sunday night**. In the city they pay up to 122%.
+- **The most expensive ones cost billions**, such as the Sky Garden Resort at Bayfront. **Land** pays only 2 to 5%, but the Suay Ghost cannot spend it.
+- **A hub jumps** on the map when you can afford everything that is for sale there. Own the whole hub and its profit doubles.
+- **The first destination pays S$700K**, and every next one pays **1.4 times** as much as the one before, up to S$1B.
 
 ## Meet Vanda
 
@@ -56,11 +63,13 @@
 
 - **Continue:** keep up to **3 saved games**. Every game saves by itself.
 - **Play solo:** you against the computer.
+- **Your own time frame:** pick any first and last day of 2027, from one day to **12 months**, or press a quick choice.
 - **Multiplayer:** on one device, or online with friends.
 - **Achievements:** earn **24**, wear one as a badge beside your name, and pick the ones you want to aim for.
 - **Records:** your best games, wins, stops ridden and the time each game took.
 - **How to play:** the rules, the **card catalogue** and all special days.
 - **A living street** rolls by at the top. Its light follows the time on your clock, and your players ride in as you choose them.
+- **Music:** every part of the island has its own tune, and every player has a clink of their own.
 - **Settings:** a **navy** or **brown** page, a **smooth** or **retro** look, and **Check for updates**.
 
 ## The stops
