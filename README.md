@@ -41,6 +41,15 @@
 
 <br clear="right">
 
+## Seasons and special earnings
+
+<img src="docs/season.jpg" width="100%" alt="Vanda announces National Day: Plus stops pay double, and every player and computer player gets money">
+
+**Vanda announces the special days of Singapore** to every player and every computer player: public holidays, the June school holidays, durian season and more.
+
+- **Some give money or cards** to everybody. **Some change the rules** for a while, such as bicycles that roll 2 dice on Earth Day.
+- **Special earnings:** the Rider of the Week, a payday every month, a bonus for long rides and for owning a whole hub, and a little help for the player in last place.
+
 ## Many ways to play
 
 <img src="docs/menu.jpg" width="100%" alt="The main page: a street in Singapore with four riders, and a menu drawn as an MRT line: Continue, Play solo, Multiplayer, Achievements, Records, Replays, How to play and Settings">
@@ -49,9 +58,10 @@
 - **Play solo:** you against the computer.
 - **Multiplayer:** on one device, or online with friends.
 - **Achievements:** earn **24**, wear one as a badge beside your name, and pick the ones you want to aim for.
-- **Records:** your best games, wins and stops ridden.
+- **Records:** your best games, wins, stops ridden and the time each game took.
+- **How to play:** the rules, the **card catalogue** and all special days.
 - **A living street** rolls by at the top. Its light follows the time on your clock, and your players ride in as you choose them.
-- **Settings:** a **navy** or **brown** page, and a **smooth** or **retro** look.
+- **Settings:** a **navy** or **brown** page, a **smooth** or **retro** look, and **Check for updates**.
 
 ## The stops
 
@@ -119,6 +129,6 @@ Open the menu during a game and choose **Save play log**. Later, choose **Replay
 
 ## Credits
 
-Bus stop names, codes and positions come from the Land Transport Authority (LTA DataMall), through the SG Bus Data project. The city is a stylised drawing and the shop names are made up. 3D by three.js, online play by PeerJS. This is a hobby game with no link to any transport operator.
+Bus stop names, codes and positions come from the Land Transport Authority (LTA DataMall), through the SG Bus Data project. The dates of holidays in 2027 come from the Ministry of Manpower and the Ministry of Education. The city is a stylised drawing and the shop names are made up. 3D by three.js, online play by PeerJS. This is a hobby game with no link to any transport operator.
 
 The earlier game in this repository, [City Loop SG](https://saifami5678.github.io/SBS-Cycle-SG-Game/city-loop/), can still be played.

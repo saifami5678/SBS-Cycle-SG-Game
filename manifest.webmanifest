@@ -19,6 +19,7 @@
   "screenshots": [
     { "src": "shots/menu.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "Play solo, together or online" },
     { "src": "shots/roulette.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "Spin the roulette for the first destination" },
+    { "src": "shots/season.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "Vanda announces the special days of Singapore" },
     { "src": "shots/play.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "Race across Singapore" },
     { "src": "shots/routes.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "Find a route and choose where to go" },
     { "src": "shots/phone1.jpg", "sizes": "780x1500", "type": "image/jpeg", "form_factor": "narrow", "label": "Play on a phone" },
