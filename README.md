@@ -31,14 +31,27 @@
 | <img src="docs/turn-1.jpg" width="200" alt="The roulette that picks the first destination"> | <img src="docs/turn-2.jpg" width="200" alt="A route shown on the map with Go here and Cancel buttons"> | <img src="docs/turn-3.jpg" width="200" alt="A bus riding from stop to stop"> | <img src="docs/turn-4.jpg" width="200" alt="The list of shops for sale at a station"> |
 | The **roulette** picks the first destination | Roll the dice, press **Find routes**, and the places you can reach **blink upwards** | Or steer with the **arrow keys** or the pad | They pay you **every Sunday night** |
 
-**Bus, MRT and Cab cards** roll more dice than the bicycle. After the last day, the player with the most **cash, savings and shops** wins.
+**Bus, MRT and Cab cards** roll more dice than the bicycle. Every game ends on **New Year's Eve**, and the player with the most **cash, savings and shops** wins.
 
 ## Shops, land and prizes
 
 - **Shops start at S$100K** and pay **50% or more of their price every Sunday night**. In the city they pay up to 122%.
 - **The most expensive ones cost billions**, such as the Sky Garden Resort at Bayfront. **Land** pays only 2 to 5%, but the Suay Ghost cannot spend it.
-- **A hub jumps** on the map when you can afford everything that is for sale there. Own the whole hub and its profit doubles.
-- **The first destination pays S$700K**, and every next one pays **1.4 times** as much as the one before, up to S$1B.
+- **A hub jumps** on the map when you can afford everything that is for sale there. Own the whole hub and its profit doubles, and you can **renovate** its shops: twice the value and twice the profit.
+- **Ten helpers** wait at certain hubs. Own the whole hub and they work for you, such as an architect who makes renovating cheaper.
+- **The first destination pays S$700K**, and every next one pays **1.4 times** as much as the one before, up to S$1B. Reach **two or more in a row** and you get 25% on top, then 50%, 100% and more.
+
+## Your own week
+
+<img src="docs/week.jpg" width="100%" alt="The weekly screen: your place, a graph of everybody's assets, money in and money out">
+
+**Every Sunday night, each player gets a page of their own:** your place, a graph of everybody's assets, where your money came from, where it went, your best hub and what comes next week. On one device you read them one after the other. Online, everybody sees their own.
+
+## New Year's Eve
+
+<img src="docs/newyear.jpg" width="100%" alt="The countdown on New Year's Eve with fireworks over Singapore">
+
+**31 December is the last day of every game.** Everybody meets in the city for a **countdown and fireworks**, and then come the results, the graph of the whole game and a few awards.
 
 ## Meet Vanda
 
@@ -55,6 +68,8 @@
 **Vanda announces the special days of Singapore** to every player and every computer player: public holidays, the June school holidays, durian season and more.
 
 - **Some give money or cards** to everybody. **Some change the rules** for a while, such as bicycles that roll 2 dice on Earth Day.
+- **In fashion:** every Monday another kind of business, such as food or shopping, earns double on Sunday.
+- **Surprises:** a gang of otters may help itself to your cash, a lucky bag lets you pick one of three, and a film crew can make one of your shops famous.
 - **Special earnings:** the Rider of the Week, a payday every month, a bonus for long rides and for owning a whole hub, and a little help for the player in last place.
 
 ## Many ways to play
@@ -63,14 +78,15 @@
 
 - **Continue:** keep up to **3 saved games**. Every game saves by itself.
 - **Play solo:** you against the computer.
-- **Your own time frame:** pick any first and last day of 2027, from one day to **12 months**, or press a quick choice.
+- **Your own time frame:** pick the first day, from one day to **12 months** before New Year's Eve, or press a quick choice.
+- **Game settings:** computer level, money and cards at the start, a head start for people, the Suay Ghost and surprises. Everything is ready to play without touching them.
 - **Multiplayer:** on one device, or online with friends.
-- **Achievements:** earn **24**, wear one as a badge beside your name, and pick the ones you want to aim for.
+- **Achievements:** earn **28**, wear one as a badge beside your name, and pick the ones you want to aim for.
 - **Records:** your best games, wins, stops ridden and the time each game took.
 - **How to play:** the rules, the **card catalogue** and all special days.
 - **A living street** rolls by at the top. Its light follows the time on your clock, and your players ride in as you choose them.
 - **Music:** every part of the island has its own tune, and every player has a clink of their own.
-- **Settings:** a **navy** or **brown** page, a **smooth** or **retro** look, and **Check for updates**.
+- **Settings:** a **navy** or **brown** page, a **full** or **short** weekly screen, and **Check for updates**.
 
 ## The stops
 
@@ -80,9 +96,9 @@
 | <img src="docs/tile-plus.png" width="34" alt="+"> | **Plus** | You earn money. |
 | <img src="docs/tile-minus.png" width="34" alt="−"> | **Minus** | You lose money. |
 | <img src="docs/tile-gift.png" width="34" alt="?"> | **Lucky Card** | You get a free random card. |
-| <img src="docs/tile-shop.png" width="34" alt="C"> | **Card Shop** | You can buy cards. |
+| <img src="docs/tile-shop.png" width="34" alt="C"> | **Card Shop** | You can buy cards, and sell the ones you do not need. |
 
-**Zoom in** and the station names appear. **Tap any stop once** to read about it. And watch out for the **Suay Ghost**: when someone reaches the goal, it follows whoever is farthest away. **Ride over another player and it jumps to them at once.** Avoid everyone and it stays with you.
+**Zoom in** and the station names appear. **Tap any stop once** to read about it. And watch out for the **Suay Ghost**: when someone reaches the goal, it follows whoever is farthest away. **Ride over another player and it jumps to them at once.** Avoid everyone and it stays with you. Keep it too long and it may put on a crown and become **the King**, which takes much more.
 
 ## The map
 
