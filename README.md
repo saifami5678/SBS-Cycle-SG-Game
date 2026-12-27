@@ -24,6 +24,19 @@
 
 <p align="center"><img src="docs/play.webp" width="860" alt="Throw the dice, pick a route, ride to the festival house and win the prize; then the arrivals board shows the next destination"></p>
 
+## The story
+
+<img src="docs/cast.jpg" width="100%" alt="The nine characters of the game on a street in Singapore: Chairman Goh, Vanda, Jaya, Kopi the otter, Auntie Lucky, Mr Bala, the Suay Ghost, King Suay and Little Suay">
+
+**Chairman Goh started with one bicycle and one bell.** Fifty years later his shops are everywhere, and on New Year's Eve he will retire. **Whoever owns the most that night gets his Golden Bell.** The Suay Ghost has heard about the money, too.
+
+| The start | Cut scenes | Ride cards |
+|:---:|:---:|:---:|
+| <img src="docs/story-1.jpg" width="270" alt="Chairman Goh talks in his office"> | <img src="docs/story-2.jpg" width="270" alt="King Suay appears on the map"> | <img src="docs/story-3.jpg" width="270" alt="A rider and a double-decker bus race across the screen"> |
+| The story, and all riders **introduce themselves**. Pick **one of 7 riders** and tell them your name | The characters talk when you **arrive**, when a **ghost** moves in, when you own a **whole hub**, on the news and at the ceremony | Every Bus, MRT and Cab card starts with a **big entrance** |
+
+Tap to go on, or press **Skip**. In the settings you can choose **all scenes, a few or none**. All characters were made for this game.
+
 ## One turn
 
 | 1. Spin | 2. Find a route | 3. Ride there | 4. Buy shops |
@@ -42,6 +55,15 @@
 - **Arrive first** and you get fireworks and the prize. Then the **arrivals board** flips its letters to the next destination.
 - **The Suay Ghost** flies to whoever is farthest away.
 - When the sign at the top starts to glow, **one good throw** can take you there.
+
+## Rarer stops and new deals
+
+| Helipad | Copy Shop | Lucky Draw | Buy out |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/new-1.jpg" width="200" alt="Three hubs to fly to"> | <img src="docs/new-2.jpg" width="200" alt="Auntie Lucky asks which card to copy"> | <img src="docs/new-3.jpg" width="200" alt="Kopi sells tickets for the Lucky Draw"> | <img src="docs/new-4.jpg" width="200" alt="The list of shops at a hub with Buy out buttons"> |
+| **Fly to one of three hubs** | **Copy a card** in your hand | A ticket costs S$100K, and the first prize is **ten times** as much | **Take over a shop** of another player for 4 times its value |
+
+**Makan Trail:** collect a stamp at Maxwell, Newton, Chinatown, Bedok and Clementi. A full card pays **S$1.5M**.
 
 ## Something to play at every stop
 
@@ -73,11 +95,11 @@
 
 **31 December is the last day of every game.** Everybody meets in the city for a **countdown and fireworks**, and then come the results, the graph of the whole game and a few awards.
 
-## Meet Vanda
+## Vanda, your bus captain
 
 <img src="docs/vanda.png" align="right" width="150" alt="Vanda, a bus captain with an orchid on her cap">
 
-**Vanda is your bus captain.** She shows new players around, and at every stop she tells you **what you are granted** or what it costs. Each kind of news has its own calm colour, so you know it at a glance.
+**Vanda** shows new players around, and at every stop she tells you **what you are granted** or what it costs. Each kind of news has its own calm colour, so you know it at a glance.
 
 <br clear="right">
 
@@ -101,7 +123,7 @@
 - **Your own time frame:** pick the first day, from one day to **12 months** before New Year's Eve, or press a quick choice.
 - **Game settings:** computer level, money and cards at the start, a head start for people, the Suay Ghost and surprises. Everything is ready to play without touching them.
 - **Multiplayer:** on one device, or online with friends.
-- **Achievements:** earn **30**, wear one as a badge beside your name, and pick the ones you want to aim for.
+- **Achievements:** earn **32**, wear one as a badge beside your name, and pick the ones you want to aim for.
 - **Records:** your best games, wins, stops ridden and the time each game took.
 - **How to play:** the rules, the **card catalogue** and all special days.
 - **A living street** rolls by at the top. Its light follows the time on your clock, and your players ride in as you choose them.
@@ -117,6 +139,9 @@
 | <img src="docs/tile-minus.png" width="34" alt="−"> | **Minus** | A slot machine decides how much you pay. With luck, nothing. |
 | <img src="docs/tile-gift.png" width="34" alt="?"> | **Lucky Card** | The reel stops at a free card. |
 | <img src="docs/tile-shop.png" width="34" alt="C"> | **Card Shop** | You can buy cards, and sell the ones you do not need. |
+| <img src="docs/tile-copy.png" width="34" alt="Two cards"> | **Copy Shop** | The machine copies one of your cards. |
+| <img src="docs/tile-fly.png" width="34" alt="H"> | **Helipad** | A helicopter takes you to a hub. |
+| <img src="docs/tile-draw.png" width="34" alt="Star"> | **Lucky Draw** | Buy a ticket and try your luck. |
 
 **Zoom in** and the station names appear. **Tap any stop once** to read about it. And watch out for the **Suay Ghost**: when someone reaches the goal, it follows whoever is farthest away. **Ride over another player and it jumps to them at once.** Avoid everyone and it stays with you. Keep it too long and it may put on a crown and become **the King**, which takes much more.
 
@@ -160,6 +185,7 @@ The app **updates by itself** the next time you open it with internet.
 | F | Find routes |
 | K | Cards |
 | M | Whole island |
+| H | Only the board, without the panels |
 | Enter, Esc | Choose, cancel |
 
 </details>
