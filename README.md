@@ -24,16 +24,16 @@
 
 <p align="center"><img src="docs/play.webp" width="860" alt="Throw the dice, pick a route, ride to the festival house and win the prize; then the arrivals board shows the next destination"></p>
 
-## The story
+## The characters
 
 <img src="docs/cast.jpg" width="100%" alt="The nine characters of the game on a street in Singapore: Chairman Goh, Vanda, Jaya, Kopi the otter, Auntie Lucky, Mr Bala, the Suay Ghost, King Suay and Little Suay">
 
-**Chairman Goh started with one bicycle and one bell.** Fifty years later his shops are everywhere, and on New Year's Eve he will retire. **Whoever owns the most that night gets his Golden Bell.** The Suay Ghost has heard about the money, too.
+**They host the game and pop up all the time.** Vanda drives, Kopi reads the news, Jaya sells the shops, Auntie Lucky sells cards, Mr Bala runs the bank, and Chairman Goh hands the trophy to the winner. The ghosts only want your money.
 
 | The start | Cut scenes | Ride cards |
 |:---:|:---:|:---:|
-| <img src="docs/story-1.jpg" width="270" alt="Chairman Goh talks in his office"> | <img src="docs/story-2.jpg" width="270" alt="King Suay appears on the map"> | <img src="docs/story-3.jpg" width="270" alt="A rider and a double-decker bus race across the screen"> |
-| The story, and all riders **introduce themselves**. Pick **one of 7 riders** and tell them your name | The characters talk when you **arrive**, when a **ghost** moves in, when you own a **whole hub**, on the news and at the ceremony | Every Bus, MRT and Cab card starts with a **big entrance** |
+| <img src="docs/scene-1.jpg" width="270" alt="Vanda and Kopi welcome the players"> | <img src="docs/scene-2.jpg" width="270" alt="King Suay appears on the map"> | <img src="docs/scene-3.jpg" width="270" alt="A rider and a double-decker bus race across the screen"> |
+| The characters say hello, and all riders **introduce themselves**. Pick **one of 7 riders** and tell them your name | The characters talk when you **arrive**, when a **ghost** moves in, when you own a **whole hub**, on the news and at the ceremony | Every Bus, MRT and Cab card starts with a **big entrance** |
 
 Tap to go on, or press **Skip**. In the settings you can choose **all scenes, a few or none**. All characters were made for this game.
 
