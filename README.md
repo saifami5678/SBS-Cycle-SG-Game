@@ -22,29 +22,20 @@
   <a href="https://saifami5678.github.io/SBS-Cycle-SG-Game/get/#download"><img src="docs/btn-file.png" height="60" alt="Download the file"></a>
 </p>
 
-<p align="center"><img src="docs/play.webp" width="860" alt="Throw the dice, pick a route, ride to the festival house and win the prize; then the arrivals board shows the next destination"></p>
+<p align="center"><img src="docs/play.webp" width="860" alt="Throw the dice, pick a route, ride to the festival house and win the prize; then the big board shows the next destination"></p>
 
-## The characters
+## How a game goes
 
-<img src="docs/cast.jpg" width="100%" alt="The nine characters of the game on a street in Singapore: Chairman Goh, Vanda, Jaya, Kopi the otter, Auntie Lucky, Mr Bala, the Suay Ghost, King Suay and Little Suay">
+**Every turn is one month.** A game begins in April and lasts **1 to 100 years**: you choose the players, the map and the length.
 
-**They host the game and pop up all the time.** Vanda drives, Kopi reads the news, Jaya sells the shops, Auntie Lucky sells cards, Mr Bala runs the bank, and Chairman Goh hands the trophy to the winner. The ghosts only want your money.
-
-| The start | Cut scenes | Ride cards |
-|:---:|:---:|:---:|
-| <img src="docs/scene-1.jpg" width="270" alt="Vanda and Kopi welcome the players"> | <img src="docs/scene-2.jpg" width="270" alt="King Suay appears on the map"> | <img src="docs/scene-3.jpg" width="270" alt="A rider and a double-decker bus race across the screen"> |
-| The characters say hello, and all riders **introduce themselves**. Pick **one of 7 riders** and tell them your name | The characters talk when you **arrive**, when a **ghost** moves in, when you own a **whole hub**, on the news and at the ceremony | Every Bus, MRT and Cab card starts with a **big entrance** |
-
-Tap to go on, or press **Skip**. In the settings you can choose **all scenes, a few or none**. All characters were made for this game.
-
-## One turn
-
-| 1. Spin | 2. Find a route | 3. Ride there | 4. Buy shops |
+| 1. The big board | 2. Find a route | 3. Ride there | 4. Buy shops |
 |:---:|:---:|:---:|:---:|
-| <img src="docs/turn-1.jpg" width="200" alt="The roulette that picks the first destination"> | <img src="docs/turn-2.jpg" width="200" alt="A route shown on the map with Go here and Cancel buttons"> | <img src="docs/turn-3.jpg" width="200" alt="A bus riding from stop to stop"> | <img src="docs/turn-4.jpg" width="200" alt="The list of shops for sale at a station"> |
-| The **roulette** picks the first destination, and a **festival house** pops up there | Throw the dice, press **Find routes**, and the places you can reach **blink upwards** | Or steer with the **arrow keys** or the pad | They pay you **every Sunday night** |
+| <img src="docs/turn-1.jpg" width="200" alt="Kopi the otter beside a big board with a map of the island and the name of the first destination"> | <img src="docs/turn-2.jpg" width="200" alt="A route shown on the map with Go here and Cancel buttons"> | <img src="docs/turn-3.jpg" width="200" alt="A bus riding from stop to stop"> | <img src="docs/turn-4.jpg" width="200" alt="The list of shops for sale at a station"> |
+| Kopi flips through the stations. Press **Stop!** and the **first destination** is drawn | Throw the dice, press **Find routes**, and the places you can reach **blink upwards** | Or steer with the **arrow keys** or the pad | They pay you **every year after March** |
 
-**Bus, MRT and Cab cards** roll more dice than the bicycle. Every game ends on **New Year's Eve**, and the player with the most **cash, savings and shops** wins.
+**Bus, MRT and Cab cards** roll more dice than the bicycle. After the last March, **cash, savings and shops** are added up, and the richest player wins.
+
+**Three maps:** the whole island, only the **West**, or only the **East**. The city in the middle belongs to both.
 
 ## Reach the festival house
 
@@ -52,9 +43,59 @@ Tap to go on, or press **Skip**. In the settings you can choose **all scenes, a 
 
 **The destination is a big festival house that pops out of the map**, with flags, balloons and rays of light. It grows when you zoom out, so you can always spot it.
 
-- **Arrive first** and you get fireworks and the prize. Then the **arrivals board** flips its letters to the next destination.
-- **The Suay Ghost** flies to whoever is farthest away.
+- **Arrive first** and you get fireworks and the prize. Then the **big board** draws the next destination.
+- **The Suay Ghost** flies to whoever is farthest away, and costs money or cards on every turn.
 - When the sign at the top starts to glow, **one good throw** can take you there.
+
+## The results of a year
+
+<img src="docs/year.jpg" width="100%" alt="The results of the year: a table with everybody from the first to the fourth place, what their shops paid, and their total assets">
+
+**After every March all shops pay**, and Chairman Goh reads out the table from the last place to the first. Then each player gets **a page of their own**: a graph, where the money came from, where it went, and the best hub.
+
+## The King is coming
+
+| The sky turns purple | Ten dice | All cards in the bin |
+|:---:|:---:|:---:|
+| <img src="docs/king-1.jpg" width="270" alt="The map in dark purple with King Suay behind a rider"> | <img src="docs/king-2.jpg" width="270" alt="King Suay rolls ten dice for 30 dots, which cost S$107.7M"> | <img src="docs/scene-2.jpg" width="270" alt="King Suay speaks in a cut scene"> |
+| From **year 4** on, the ghost can put on a crown | He rolls **ten dice**, and you pay for every dot | He empties your **whole hand**, or throws your shops away |
+
+<img src="docs/island.jpg" width="100%" alt="Suay Island: a ring of squares with minus signs, King Suay in the middle and three doors, one of them already shut">
+
+**Or he drops you on Suay Island.** Every square there costs something. There are **three doors**, and only one leads out. Ride over somebody before that happens, and the ghost is theirs.
+
+## Surprises on the way
+
+| Ice kacang tower | Dragon boat race | Singapore quiz |
+|:---:|:---:|:---:|
+| <img src="docs/game-1.jpg" width="270" alt="Layers of coloured ice stacked on a bowl"> | <img src="docs/game-2.jpg" width="270" alt="Four dragon boats race to the finish line"> | <img src="docs/game-3.jpg" width="270" alt="Kopi asks: The Merlion has the head of a lion. What is its body?"> |
+| **Stop every layer** right above the last one | **Paddle to the drum.** Everybody races for a prize | **Three questions** from Kopi about the island |
+
+| Slot machines | Dice duel | Coin rain |
+|:---:|:---:|:---:|
+| <img src="docs/fun-1.jpg" width="270" alt="A slot machine at a Plus stop with amounts of money on its reel"> | <img src="docs/fun-2.jpg" width="270" alt="Two players throw a die against each other"> | <img src="docs/fun-3.jpg" width="270" alt="Catching coins in the basket of a bicycle"> |
+| **Plus, Minus and Lucky Card stops:** press **Stop!** One place is a **jackpot** | **Stop where somebody else is** and you both throw a die for the stake | **Catch the coins** in your basket, and keep away from the durians |
+
+| The pickpocket | Heroes of Singapore |
+|:---:|:---:|
+| <img src="docs/kera.jpg" width="400" alt="Quick Kera, a macaque with a cap and a money bag, runs past a rider"> | <img src="docs/hero.jpg" width="400" alt="A scroll about Agnes Joaquim, 1854 to 1899, with a picture of an orchid"> |
+| **Quick Kera** follows players who carry more than **S$100M** in cash and takes some of it, or all. Savings in a **bank** are safe | Own **3 shops** at the right hub, and a **scroll** unrolls. Nine people from history support you, such as Tan Tock Seng, Agnes Joaquim and Tan Kah Kee |
+
+## The last picture
+
+<img src="docs/end.jpg" width="100%" alt="Congratulations! The winner with a trophy, the whole cast beside an MRT train, petals, fireworks and a cheerful King Suay behind the train">
+
+**When the last year is over**, everybody's money is added up on one screen, and the whole cast celebrates the winner beside a train, with fireworks and bougainvillea petals.
+
+## The characters
+
+<img src="docs/cast.jpg" width="100%" alt="The ten characters of the game on a street in Singapore: Chairman Goh, Vanda, Jaya, Kopi the otter, Auntie Lucky, Mr Bala, the Suay Ghost, King Suay, Little Suay and Quick Kera">
+
+**They host the game and pop up all the time.** Vanda drives, Kopi draws the destinations, Jaya sells the shops, Auntie Lucky sells cards, Mr Bala runs the bank, and Chairman Goh hands out the trophy. The ghosts and the monkey only want your money.
+
+- **Pick one of 7 riders** and tell them your name. Every other player gets a different one.
+- **Short scenes** play when you arrive, when a ghost moves in and when you own a whole hub. Tap to go on, or press **Skip**. In the settings you can choose **all, a few or none**.
+- Every Bus, MRT and Cab card starts with a **big entrance**. All characters were made for this game.
 
 ## Rarer stops and new deals
 
@@ -65,35 +106,20 @@ Tap to go on, or press **Skip**. In the settings you can choose **all scenes, a 
 
 **Makan Trail:** collect a stamp at Maxwell, Newton, Chinatown, Bedok and Clementi. A full card pays **S$1.5M**.
 
-## Something to play at every stop
-
-| Slot machines | Dice duel | Coin rain |
-|:---:|:---:|:---:|
-| <img src="docs/fun-1.jpg" width="270" alt="A slot machine at a Plus stop with amounts of money on its reel"> | <img src="docs/fun-2.jpg" width="270" alt="Two players throw a die against each other"> | <img src="docs/fun-3.jpg" width="270" alt="Catching coins in the basket of a bicycle"> |
-| **Plus, Minus and Lucky Card stops:** press **Stop!** and see where the reel ends. One place is a **jackpot** | **Stop where somebody else is** and you both throw a die for the stake | **Sometimes it rains coins:** catch them in your basket, and keep away from the durians |
-
-**Hold a button to shake the dice**, and let go to throw them.
-
 ## Shops, land and prizes
 
-- **Shops start at S$100K** and pay **50% or more of their price every Sunday night**. In the city they pay up to 122%.
+- **Shops start at S$100K** and pay **50% or more of their price every year**. In the city they pay up to 122%.
 - **The most expensive ones cost billions**, such as the Sky Garden Resort at Bayfront. **Land** pays only 2 to 5%, but the Suay Ghost cannot spend it.
 - **Little houses in your colour** grow on every hub where you own something.
 - **A hub jumps** on the map when you can afford everything that is for sale there. Own the whole hub and its profit doubles, and you can **renovate** its shops: twice the value and twice the profit.
 - **Ten helpers** wait at certain hubs. Own the whole hub and they work for you, such as an architect who makes renovating cheaper.
 - **The first destination pays S$700K**, and every next one pays **1.4 times** as much as the one before, up to S$1B. Reach **two or more in a row** and you get 25% on top, then 50%, 100% and more.
 
-## Your own week
-
-<img src="docs/week.jpg" width="100%" alt="The weekly screen: your place, a graph of everybody's assets, money in and money out">
-
-**Every Sunday night, each player gets a page of their own:** your place, a graph of everybody's assets, where your money came from, where it went, your best hub and what comes next week. On one device you read them one after the other. Online, everybody sees their own.
-
-## New Year's Eve
+## Prefer a shorter calendar?
 
 <img src="docs/newyear.jpg" width="100%" alt="The countdown on New Year's Eve with fireworks over Singapore">
 
-**31 December is the last day of every game.** Everybody meets in the city for a **countdown and fireworks**, and then come the results, the graph of the whole game and a few awards.
+Under **Game settings** you can switch from months to **days**: every turn is one day, shops pay on **Sunday nights**, and the game ends on **New Year's Eve** with a countdown. Pick any length from one day to 12 months.
 
 ## Vanda, your bus captain
 
@@ -110,9 +136,9 @@ Tap to go on, or press **Skip**. In the settings you can choose **all scenes, a 
 **Vanda announces the special days of Singapore** to every player and every computer player: public holidays, the June school holidays, durian season and more.
 
 - **Some give money or cards** to everybody. **Some change the rules** for a while, such as bicycles that roll 2 dice on Earth Day.
-- **In fashion:** every Monday another kind of business, such as food or shopping, earns double on Sunday.
+- **In fashion:** every April another kind of business, such as food or shopping, becomes popular and earns double.
 - **Surprises:** a gang of otters may help itself to your cash, a lucky bag lets you pick one of three, and a film crew can make one of your shops famous.
-- **Special earnings:** the Rider of the Week, a payday every month, a bonus for long rides and for owning a whole hub, and a little help for the player in last place.
+- **Special earnings:** the Rider of the Year, a bonus every December, a bonus for long rides and for owning a whole hub, and a little help for the player in last place.
 
 ## Many ways to play
 
@@ -120,15 +146,15 @@ Tap to go on, or press **Skip**. In the settings you can choose **all scenes, a 
 
 - **Continue:** keep up to **3 saved games**. Every game saves by itself.
 - **Play solo:** you against the computer.
-- **Your own time frame:** pick the first day, from one day to **12 months** before New Year's Eve, or press a quick choice.
-- **Game settings:** computer level, money and cards at the start, a head start for people, the Suay Ghost and surprises. Everything is ready to play without touching them.
+- **Map and length:** the whole island, the West or the East, and any number of years from **1 to 100**.
+- **Game settings:** months or days, computer level, money and cards at the start, a head start for people, the Suay Ghost and surprises. Everything is ready to play without touching them.
 - **Multiplayer:** on one device, or online with friends.
-- **Achievements:** earn **32**, wear one as a badge beside your name, and pick the ones you want to aim for.
+- **Achievements:** earn **35**, wear one as a badge beside your name, and pick the ones you want to aim for.
 - **Records:** your best games, wins, stops ridden and the time each game took.
 - **How to play:** the rules, the **card catalogue** and all special days.
 - **A living street** rolls by at the top. Its light follows the time on your clock, and your players ride in as you choose them.
 - **Music:** every part of the island has its own tune, and every player has a clink of their own.
-- **Settings:** a **navy** or **brown** page, a **full** or **short** weekly screen, and **Check for updates**.
+- **Settings:** a **navy** or **brown** page, a **full** or **short** results screen, and **Check for updates**.
 
 ## The stops
 
@@ -143,7 +169,7 @@ Tap to go on, or press **Skip**. In the settings you can choose **all scenes, a 
 | <img src="docs/tile-fly.png" width="34" alt="H"> | **Helipad** | A helicopter takes you to a hub. |
 | <img src="docs/tile-draw.png" width="34" alt="Star"> | **Lucky Draw** | Buy a ticket and try your luck. |
 
-**Zoom in** and the station names appear. **Tap any stop once** to read about it. And watch out for the **Suay Ghost**: when someone reaches the goal, it follows whoever is farthest away. **Ride over another player and it jumps to them at once.** Avoid everyone and it stays with you. Keep it too long and it may put on a crown and become **the King**, which takes much more.
+**Zoom in** and the station names appear. **Tap any stop once** to read about it. And watch out for the **Suay Ghost**: when someone reaches the goal, it follows whoever is farthest away. **Ride over another player and it jumps to them at once.** Avoid everyone and it stays with you. Keep it too long and it may put on a crown.
 
 ## The map
 
@@ -200,6 +226,6 @@ Open the menu during a game and choose **Save play log**. Later, choose **Replay
 
 ## Credits
 
-Bus stop names, codes and positions come from the Land Transport Authority (LTA DataMall), through the SG Bus Data project. The dates of holidays in 2027 come from the Ministry of Manpower and the Ministry of Education. The city is a stylised drawing and the shop names are made up. 3D by three.js, online play by PeerJS. This is a hobby game with no link to any transport operator.
+Bus stop names, codes and positions come from the Land Transport Authority (LTA DataMall), through the SG Bus Data project. The dates of holidays in 2027 come from the Ministry of Manpower and the Ministry of Education. The facts about the heroes come from the National Library Board (Singapore Infopedia and BiblioAsia), the National Heritage Board (Roots) and NParks. The city is a stylised drawing and the shop names are made up. 3D by three.js, online play by PeerJS. This is a hobby game with no link to any transport operator.
 
 The earlier game in this repository, [City Loop SG](https://saifami5678.github.io/SBS-Cycle-SG-Game/city-loop/), can still be played.

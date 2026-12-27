@@ -18,7 +18,7 @@
   ],
   "screenshots": [
     { "src": "shots/menu.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "Play solo, together or online" },
-    { "src": "shots/roulette.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "Spin the roulette for the first destination" },
+    { "src": "shots/roulette.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "Kopi draws the first destination on the big board" },
     { "src": "shots/season.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "Vanda announces the special days of Singapore" },
     { "src": "shots/play.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "Race across Singapore" },
     { "src": "shots/goal.jpg", "sizes": "1200x675", "type": "image/jpeg", "form_factor": "wide", "label": "Reach the festival house first and win the prize" },
