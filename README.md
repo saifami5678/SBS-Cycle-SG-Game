@@ -26,12 +26,12 @@
 
 ## How a game goes
 
-**Every turn is one month.** A game begins in April and lasts **1 to 100 years**: you choose the players, the map and the length.
+**Every turn is one month.** A game begins in April and lasts **1 to 100 years**: you choose the players, the map, the length and **how clever the computer players are**.
 
 | 1. The big board | 2. Find a route | 3. Ride there | 4. Buy shops |
 |:---:|:---:|:---:|:---:|
-| <img src="docs/turn-1.jpg" width="200" alt="Kopi the otter beside a big board with a map of the island and the name of the first destination"> | <img src="docs/turn-2.jpg" width="200" alt="A route shown on the map with Go here and Cancel buttons"> | <img src="docs/turn-3.jpg" width="200" alt="A bus riding from stop to stop"> | <img src="docs/turn-4.jpg" width="200" alt="The list of shops for sale at a station"> |
-| Kopi flips through the stations. Press **Stop!** and the **first destination** is drawn | Throw the dice, press **Find routes**, and the places you can reach **blink upwards** | Or steer with the **arrow keys** or the pad | They pay you **every year after March** |
+| <img src="docs/turn-1.jpg" width="200" alt="Kopi the otter beside a big board with a map of the island and the name of the first destination"> | <img src="docs/turn-2.jpg" width="200" alt="A route shown on the map with Go here and Cancel buttons"> | <img src="docs/turn-3.jpg" width="200" alt="A bus riding from stop to stop"> | <img src="docs/turn-4.jpg" width="200" alt="A box at the side with Buy shops, Buy from the top, Cards and End turn, and the list of shops"> |
+| Kopi flips through the stations. Press **Stop!** and the **first destination** is drawn | Throw the dice, press **Find routes**, and the places you can reach **blink upwards** | Or steer with the **arrow keys** or the pad | A **box at the side** opens: buy one shop, or **buy from the top** of the list |
 
 **Bus, MRT and Cab cards** roll more dice than the bicycle. After the last March, **cash, savings and shops** are added up, and the richest player wins.
 
@@ -41,11 +41,40 @@
 
 <img src="docs/goal.jpg" width="100%" alt="A rider in front of a big festival house with flags and balloons, under the letters GOAL! and a prize of S$700K">
 
-**The destination is a big festival house that pops out of the map**, with flags, balloons and rays of light. It grows when you zoom out, so you can always spot it.
+**The destination is a big festival house that pops out of the map**, with flags, balloons and rays of light. The **closest way** is drawn on the roads, and the red arrow follows it.
 
-- **Arrive first** and you get fireworks and the prize. Then the **big board** draws the next destination.
+- **You have to stop exactly on it.** A throw that is too high rides past. The ride buttons show your **chance**, and the card **Pick a Number** lets you choose from 1 to 6.
+- **Every ticket on the side shows the stops to go**, step by step, for you and for everybody else.
+- **Arrive first** and you get fireworks and the prize. Then the **big board** draws the next destination, at least **20 stops** from where you are.
 - **The Suay Ghost** flies to whoever is farthest away, and costs money or cards on every turn.
 - When the sign at the top starts to glow, **one good throw** can take you there.
+
+## A box at every hub
+
+<img src="docs/hub.jpg" width="100%" alt="The box at the side of the board at Newton: Buy shops, Buy from the top, Cards and End turn, next to the list of shops with prices, profits and owners">
+
+**Whenever somebody stops at a hub, a small box opens at the side.** For computer players you can watch what they choose.
+
+- **Buy shops:** pick them one by one. Sort the list by price or by profit.
+- **Buy from the top:** everything your cash is enough for, in the order of the list.
+- **Renovate**, **Cards** and **Bank**, and then **End turn**.
+
+## Six levels of computer players
+
+<img src="docs/setup.jpg" width="100%" alt="The page for a new game: number of players, six levels for the computer players, a flip calendar for the years, and three maps">
+
+| Level | | |
+|:---:|---|---|
+| **1** | **Dice only** | Only throws the dice, never more than 3, and uses no cards |
+| **2** | **Beginner** | Uses a card now and then, and buys a few shops by chance |
+| **3** | **Casual** | Looks for Plus stops and hubs |
+| **4** | **Regular** | Buys the shops that earn most, and rides over you to lose the ghost |
+| **5** | **Expert** | Waits on the stops from which an exact throw is likely |
+| **6** | **Professional** | Plans up to payday, saves for whole hubs and renovates |
+
+Or choose **?** and every computer player gets a different level.
+
+**The years are on a flip calendar.** Turn the two digits up or down: **01** is one year, and **00** is a hundred.
 
 ## The results of a year
 
@@ -74,7 +103,7 @@
 | Slot machines | Dice duel | Coin rain |
 |:---:|:---:|:---:|
 | <img src="docs/fun-1.jpg" width="270" alt="A slot machine at a Plus stop with amounts of money on its reel"> | <img src="docs/fun-2.jpg" width="270" alt="Two players throw a die against each other"> | <img src="docs/fun-3.jpg" width="270" alt="Catching coins in the basket of a bicycle"> |
-| **Plus, Minus and Lucky Card stops:** press **Stop!** One place is a **jackpot** | **Stop where somebody else is** and you both throw a die for the stake | **Catch the coins** in your basket, and keep away from the durians |
+| **Plus, Minus and Lucky Card stops:** press **Stop!** A Plus stop pays up to **S$5M**, and up to **S$10M** on special occasions | **Stop where somebody else is** and you both throw a die for the stake | **Catch the coins** in your basket, and keep away from the durians |
 
 | The pickpocket | Heroes of Singapore |
 |:---:|:---:|
@@ -112,8 +141,9 @@
 - **The most expensive ones cost billions**, such as the Sky Garden Resort at Bayfront. **Land** pays only 2 to 5%, but the Suay Ghost cannot spend it.
 - **Little houses in your colour** grow on every hub where you own something.
 - **A hub jumps** on the map when you can afford everything that is for sale there. Own the whole hub and its profit doubles, and you can **renovate** its shops: twice the value and twice the profit.
+- **Prices go up 1.5 times every 5 years**, for shops and land. What you own is worth more too, and earns more.
 - **Ten helpers** wait at certain hubs. Own the whole hub and they work for you, such as an architect who makes renovating cheaper.
-- **The first destination pays S$700K**, and every next one pays **1.4 times** as much as the one before, up to S$1B. Reach **two or more in a row** and you get 25% on top, then 50%, 100% and more.
+- **The first destination pays S$700K**, and every next one pays **1.12 times** as much as the one before, up to S$1B. Reach **two or more in a row** and you get 25% on top, then 50%, 100% and more.
 
 ## Prefer a shorter calendar?
 
@@ -147,9 +177,10 @@ Under **Game settings** you can switch from months to **days**: every turn is on
 - **Continue:** keep up to **3 saved games**. Every game saves by itself.
 - **Play solo:** you against the computer.
 - **Map and length:** the whole island, the West or the East, and any number of years from **1 to 100**.
-- **Game settings:** months or days, computer level, money and cards at the start, a head start for people, the Suay Ghost and surprises. Everything is ready to play without touching them.
+- **Computer players:** six levels, or one of each.
+- **Game settings:** months or days, money and cards at the start, a head start for people, the Suay Ghost and surprises. Everything is ready to play without touching them.
 - **Multiplayer:** on one device, or online with friends.
-- **Achievements:** earn **35**, wear one as a badge beside your name, and pick the ones you want to aim for.
+- **Achievements:** earn **37**, wear one as a badge beside your name, and pick the ones you want to aim for.
 - **Records:** your best games, wins, stops ridden and the time each game took.
 - **How to play:** the rules, the **card catalogue** and all special days.
 - **A living street** rolls by at the top. Its light follows the time on your clock, and your players ride in as you choose them.
@@ -161,7 +192,7 @@ Under **Game settings** you can switch from months to **days**: every turn is on
 | | Stop | What happens |
 |:---:|---|---|
 | <img src="docs/tile-hub.png" width="34" alt="M"> <img src="docs/tile-bus.png" width="34" alt="B"> | **MRT station or bus interchange** | Buy shops. Own every shop there and the **profit doubles**. |
-| <img src="docs/tile-plus.png" width="34" alt="+"> | **Plus** | A slot machine decides how much you earn. |
+| <img src="docs/tile-plus.png" width="34" alt="+"> | **Plus** | A slot machine decides how much you earn. The jackpot is S$5M, or S$10M on special occasions. |
 | <img src="docs/tile-minus.png" width="34" alt="−"> | **Minus** | A slot machine decides how much you pay. With luck, nothing. |
 | <img src="docs/tile-gift.png" width="34" alt="?"> | **Lucky Card** | The reel stops at a free card. |
 | <img src="docs/tile-shop.png" width="34" alt="C"> | **Card Shop** | You can buy cards, and sell the ones you do not need. |
@@ -209,6 +240,8 @@ The app **updates by itself** the next time you open it with internet.
 | Arrow keys or WASD | Move one stop |
 | Space, B, T, C | Bicycle, Bus, MRT, Cab |
 | F | Find routes |
+| G | Go to the destination, when your throw fits |
+| B, T, R, K, N, E | In the box at a hub: buy shops, buy from the top, renovate, cards, bank, end turn |
 | K | Cards |
 | M | Whole island |
 | H | Only the board, without the panels |
