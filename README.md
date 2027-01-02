@@ -37,6 +37,8 @@
 
 **Three maps:** the whole island, only the **West**, or only the **East**. The city in the middle belongs to both.
 
+**No time for a long game?** Choose **Showdown**: 3 years, everybody starts with **S$10M and 5 good cards**, and everything pays and costs 3 times as much.
+
 ## Reach the festival house
 
 <img src="docs/goal.jpg" width="100%" alt="A rider in front of a big festival house with flags and balloons, under the letters GOAL! and a prize of S$700K">
@@ -48,6 +50,7 @@
 - **Arrive first** and you get fireworks and the prize. Then the **big board** draws the next destination, at least **20 stops** from where you are.
 - **The Suay Ghost** flies to whoever is farthest away, and costs money or cards on every turn.
 - When the sign at the top starts to glow, **one good throw** can take you there.
+- **Arrive twice in a row** and you get a **lucky streak**: more money at Plus stops, smaller bills and better cards.
 
 ## A box at every hub
 
@@ -57,7 +60,27 @@
 
 - **Buy shops:** pick them one by one. Sort the list by price or by profit.
 - **Buy from the top:** everything your cash is enough for, in the order of the list.
-- **Renovate**, **Cards** and **Bank**, and then **End turn**.
+- **Renovate**, **Cards** and **Bank**, and then **End turn**. A bank keeps your savings and up to **16 cards** safe.
+
+## 53 cards
+
+<img src="docs/cards.jpg" width="100%" alt="A hand of cards: Weekly Bus Pass, Turbo Pedals, Pick a Number, Takeover Bid, Road Works, Merlion Charm, Grand Sale and Hungry Goat">
+
+**Play one card in every turn.** Find them at Lucky Card and Golden Card stops, or buy them in a Card Shop.
+
+| | What they do | For example |
+|---|---|---|
+| **Ride** | More dice | Bus, MRT and Cab rides, **Turbo Pedals**, **Encore** for one more turn |
+| **Jump** | Go somewhere else at once | **Pick a Number**, **Helicopter Tour**, **Trading Places**, the very rare **Pinpoint** |
+| **Money** | Cash, shops and sales | **Ang Pao**, **Grand Sale** for half price at the next hub, **Key to the Shop** for a free one |
+| **Rival** | Annoy the others | **Takeover Bid**, **Flat Tyre**, **Card Lock**, **Long Nap**, **Wrecking Ball** |
+| **Auto** | Work by themselves | **Merlion Charm** stops a card of a rival, **Night Light** keeps the ghost quiet |
+| **Curse** | Hurt you until you throw them away | **Hungry Goat** eats your other cards, and the ghost likes to hand them out |
+
+| Pick your rival | Close a road |
+|:---:|:---:|
+| <img src="docs/foe.jpg" width="400" alt="Who shall it be? Three rivals and how many of their shops can be taken"> | <img src="docs/works.jpg" width="400" alt="An orange road works sign on a stop"> |
+| Many cards are played **against one player**. You choose who | **Road Works** closes the stop where you are. Everybody else has to find **another way** |
 
 ## Six levels of computer players
 
@@ -70,7 +93,7 @@
 | **3** | **Casual** | Looks for Plus stops and hubs |
 | **4** | **Regular** | Buys the shops that earn most, and rides over you to lose the ghost |
 | **5** | **Expert** | Waits on the stops from which an exact throw is likely |
-| **6** | **Professional** | Plans up to payday, saves for whole hubs and renovates |
+| **6** | **Professional** | Plans up to the end of March, saves for whole hubs and renovates |
 
 Or choose **?** and every computer player gets a different level.
 
@@ -89,6 +112,10 @@ Or choose **?** and every computer player gets a different level.
 | <img src="docs/king-1.jpg" width="270" alt="The map in dark purple with King Suay behind a rider"> | <img src="docs/king-2.jpg" width="270" alt="King Suay rolls ten dice for 30 dots, which cost S$107.7M"> | <img src="docs/scene-2.jpg" width="270" alt="King Suay speaks in a cut scene"> |
 | From **year 4** on, the ghost can put on a crown | He rolls **ten dice**, and you pay for every dot | He empties your **whole hand**, or throws your shops away |
 
+**He also likes to drive.** His lorry does not stop for anybody, and the shops on its way are for sale again:
+
+<img src="docs/lorry.jpg" width="100%" alt="Out of my way! The King's purple lorry with a crown flattens a row of shops">
+
 <img src="docs/island.jpg" width="100%" alt="Suay Island: a ring of squares with minus signs, King Suay in the middle and three doors, one of them already shut">
 
 **Or he drops you on Suay Island.** Every square there costs something. There are **three doors**, and only one leads out. Ride over somebody before that happens, and the ghost is theirs.
@@ -100,10 +127,10 @@ Or choose **?** and every computer player gets a different level.
 | <img src="docs/game-1.jpg" width="270" alt="Layers of coloured ice stacked on a bowl"> | <img src="docs/game-2.jpg" width="270" alt="Four dragon boats race to the finish line"> | <img src="docs/game-3.jpg" width="270" alt="Kopi asks: The Merlion has the head of a lion. What is its body?"> |
 | **Stop every layer** right above the last one | **Paddle to the drum.** Everybody races for a prize | **Three questions** from Kopi about the island |
 
-| Slot machines | Dice duel | Coin rain |
+| Slot machines | Island news | Coin rain |
 |:---:|:---:|:---:|
-| <img src="docs/fun-1.jpg" width="270" alt="A slot machine at a Plus stop with amounts of money on its reel"> | <img src="docs/fun-2.jpg" width="270" alt="Two players throw a die against each other"> | <img src="docs/fun-3.jpg" width="270" alt="Catching coins in the basket of a bicycle"> |
-| **Plus, Minus and Lucky Card stops:** press **Stop!** A Plus stop pays up to **S$5M**, and up to **S$10M** on special occasions | **Stop where somebody else is** and you both throw a die for the stake | **Catch the coins** in your basket, and keep away from the durians |
+| <img src="docs/fun-1.jpg" width="270" alt="A slot machine at a Plus stop with amounts of money on its reel"> | <img src="docs/fun-2.jpg" width="270" alt="Hawker festival: everybody with food shops gets money at once"> | <img src="docs/fun-3.jpg" width="270" alt="Catching coins in the basket of a bicycle"> |
+| **Plus, Minus and Lucky Card stops:** press **Stop!** A Plus stop pays up to **S$5M**, and up to **S$10M** on special occasions | A hawker festival, a concert or a flash flood: **shops pay at once**, or need repairs | **Catch the coins** in your basket, and keep away from the durians |
 
 | The pickpocket | Heroes of Singapore |
 |:---:|:---:|
@@ -126,12 +153,18 @@ Or choose **?** and every computer player gets a different level.
 - **Short scenes** play when you arrive, when a ghost moves in and when you own a whole hub. Tap to go on, or press **Skip**. In the settings you can choose **all, a few or none**.
 - Every Bus, MRT and Cab card starts with a **big entrance**. All characters were made for this game.
 
-## Rarer stops and new deals
+## Food monsters
 
-| Helipad | Copy Shop | Lucky Draw | Buy out |
+<img src="docs/monsters.jpg" width="100%" alt="Ten food monsters: Kopi Kraken, Roti Ray, Durian Dragon, Laksa Serpent, Captain Chilli Crab, Ice Kacang Yeti, Bubble Tea Jelly, Satay Porcupine, Kaya Toastosaurus and Ondeh Toad">
+
+**Ten of them live on the island.** Own every shop at their hub and they move in with you. The **Durian Dragon** doubles your Plus stops, **Captain Chilli Crab** gives your bicycle one die more, and the **Satay Porcupine** keeps the ghost asleep.
+
+## Rarer stops
+
+| Helipad | Copy Shop | Lucky Draw | Swap Meet |
 |:---:|:---:|:---:|:---:|
-| <img src="docs/new-1.jpg" width="200" alt="Three hubs to fly to"> | <img src="docs/new-2.jpg" width="200" alt="Auntie Lucky asks which card to copy"> | <img src="docs/new-3.jpg" width="200" alt="Kopi sells tickets for the Lucky Draw"> | <img src="docs/new-4.jpg" width="200" alt="The list of shops at a hub with Buy out buttons"> |
-| **Fly to one of three hubs** | **Copy a card** in your hand | A ticket costs S$100K, and the first prize is **ten times** as much | **Take over a shop** of another player for 4 times its value |
+| <img src="docs/new-1.jpg" width="200" alt="Three hubs to fly to"> | <img src="docs/new-2.jpg" width="200" alt="Auntie Lucky asks which card to copy"> | <img src="docs/new-3.jpg" width="200" alt="The wheel of prizes at a Lucky Draw stop"> | <img src="docs/new-4.jpg" width="200" alt="Who shall it be? Rivals and how many cards they hold"> |
+| **Fly to one of three hubs** | **Copy a card** in your hand | **A free wheel of prizes.** With luck it pays S$800K, and more every year | **Take a card** from another player. Sometimes you get caught |
 
 **Makan Trail:** collect a stamp at Maxwell, Newton, Chinatown, Bedok and Clementi. A full card pays **S$1.5M**.
 
@@ -142,14 +175,7 @@ Or choose **?** and every computer player gets a different level.
 - **Little houses in your colour** grow on every hub where you own something.
 - **A hub jumps** on the map when you can afford everything that is for sale there. Own the whole hub and its profit doubles, and you can **renovate** its shops: twice the value and twice the profit.
 - **Prices go up 1.5 times every 5 years**, for shops and land. What you own is worth more too, and earns more.
-- **Ten helpers** wait at certain hubs. Own the whole hub and they work for you, such as an architect who makes renovating cheaper.
-- **The first destination pays S$700K**, and every next one pays **1.12 times** as much as the one before, up to S$1B. Reach **two or more in a row** and you get 25% on top, then 50%, 100% and more.
-
-## Prefer a shorter calendar?
-
-<img src="docs/newyear.jpg" width="100%" alt="The countdown on New Year's Eve with fireworks over Singapore">
-
-Under **Game settings** you can switch from months to **days**: every turn is one day, shops pay on **Sunday nights**, and the game ends on **New Year's Eve** with a countdown. Pick any length from one day to 12 months.
+- **The first destination pays S$700K**, and every next one pays **1.12 times** as much as the one before, up to S$1B.
 
 ## Vanda, your bus captain
 
@@ -159,7 +185,7 @@ Under **Game settings** you can switch from months to **days**: every turn is on
 
 <br clear="right">
 
-## Seasons and special earnings
+## Seasons
 
 <img src="docs/season.jpg" width="100%" alt="Vanda announces National Day: Plus stops pay double, and every player and computer player gets money">
 
@@ -168,7 +194,6 @@ Under **Game settings** you can switch from months to **days**: every turn is on
 - **Some give money or cards** to everybody. **Some change the rules** for a while, such as bicycles that roll 2 dice on Earth Day.
 - **In fashion:** every April another kind of business, such as food or shopping, becomes popular and earns double.
 - **Surprises:** a gang of otters may help itself to your cash, a lucky bag lets you pick one of three, and a film crew can make one of your shops famous.
-- **Special earnings:** the Rider of the Year, a bonus every December, a bonus for long rides and for owning a whole hub, and a little help for the player in last place.
 
 ## Many ways to play
 
@@ -176,16 +201,16 @@ Under **Game settings** you can switch from months to **days**: every turn is on
 
 - **Continue:** keep up to **3 saved games**. Every game saves by itself.
 - **Play solo:** you against the computer.
-- **Map and length:** the whole island, the West or the East, and any number of years from **1 to 100**.
+- **Map and length:** the whole island, the West or the East, and any number of years from **1 to 100**, or a **Showdown**.
 - **Computer players:** six levels, or one of each.
-- **Game settings:** months or days, money and cards at the start, a head start for people, the Suay Ghost and surprises. Everything is ready to play without touching them.
+- **Game settings:** money and cards at the start, the Suay Ghost and surprises. Everything is ready to play without touching them.
 - **Multiplayer:** on one device, or online with friends.
-- **Achievements:** earn **37**, wear one as a badge beside your name, and pick the ones you want to aim for.
+- **Achievements:** earn **38**, wear one as a badge beside your name, and pick the ones you want to aim for.
 - **Records:** your best games, wins, stops ridden and the time each game took.
-- **How to play:** the rules, the **card catalogue** and all special days.
+- **How to play:** the rules, **all 53 cards**, the food monsters and all special days.
 - **A living street** rolls by at the top. Its light follows the time on your clock, and your players ride in as you choose them.
 - **Music:** every part of the island has its own tune, and every player has a clink of their own.
-- **Settings:** a **navy** or **brown** page, a **full** or **short** results screen, and **Check for updates**.
+- **Settings:** sound, graphics and speed, a **navy** or **brown** page, and **Check for updates**.
 
 ## The stops
 
@@ -195,10 +220,13 @@ Under **Game settings** you can switch from months to **days**: every turn is on
 | <img src="docs/tile-plus.png" width="34" alt="+"> | **Plus** | A slot machine decides how much you earn. The jackpot is S$5M, or S$10M on special occasions. |
 | <img src="docs/tile-minus.png" width="34" alt="−"> | **Minus** | A slot machine decides how much you pay. With luck, nothing. |
 | <img src="docs/tile-gift.png" width="34" alt="?"> | **Lucky Card** | The reel stops at a free card. |
+| <img src="docs/tile-gold.png" width="34" alt="Crown"> | **Golden Card** | A free card too, but only from the good ones. |
 | <img src="docs/tile-shop.png" width="34" alt="C"> | **Card Shop** | You can buy cards, and sell the ones you do not need. |
 | <img src="docs/tile-copy.png" width="34" alt="Two cards"> | **Copy Shop** | The machine copies one of your cards. |
 | <img src="docs/tile-fly.png" width="34" alt="H"> | **Helipad** | A helicopter takes you to a hub. |
-| <img src="docs/tile-draw.png" width="34" alt="Star"> | **Lucky Draw** | Buy a ticket and try your luck. |
+| <img src="docs/tile-draw.png" width="34" alt="Star"> | **Lucky Draw** | A free wheel of prizes. |
+| <img src="docs/tile-swap.png" width="34" alt="Two arrows"> | **Swap Meet** | Take a card from another player. |
+| <img src="docs/tile-works.png" width="34" alt="Barrier"> | **Road works** | Closed for some turns. Find another way. |
 
 **Zoom in** and the station names appear. **Tap any stop once** to read about it. And watch out for the **Suay Ghost**: when someone reaches the goal, it follows whoever is farthest away. **Ride over another player and it jumps to them at once.** Avoid everyone and it stays with you. Keep it too long and it may put on a crown.
 
