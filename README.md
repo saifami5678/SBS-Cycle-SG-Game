@@ -26,7 +26,26 @@
 
 ## How a game goes
 
-**Every turn is one month.** A game begins in April and lasts **1 to 100 years**: you choose the players, the map, the length and **how clever the computer players are**.
+**Every turn is one month.** A game begins in April and lasts **1 to 100 years**.
+
+## Easy to start, for small children too
+
+<img src="docs/who.jpg" width="100%" alt="Who do you want to be? Seven 3D riders on large coloured tiles">
+
+**One question on every page, with large pictures.** Tap a picture and the next page comes. There are no lists to scroll and very few words.
+
+| How strong is the computer? | How many years? | Where do you ride? |
+|:---:|:---:|:---:|
+| <img src="docs/level.jpg" width="270" alt="Six levels shown as one to six stars, and a die for a mix"> | <img src="docs/setup.jpg" width="270" alt="A flip calendar with two digits, and quick buttons for 1, 3, 5 and 10 years"> | <img src="docs/maps.jpg" width="270" alt="Three maps: the whole island, the West and the East"> |
+| **More stars** mean a stronger computer player | **Flip the two digits**, or tap 1, 3, 5 or 10 | The **whole island**, or only one half |
+
+<img src="docs/ready.jpg" width="100%" alt="Ready to ride! Four riders jump for joy above a big Start button">
+
+- **The loudspeaker** on every page reads the question and the answers aloud, if the browser has a voice.
+- **Learn with pictures** under **How to play** explains the game on 11 pages, with one idea on each.
+- **Cards, the card shop and the choice of a rival** are large pictures as well. Longer texts have **pages with arrows** instead of a scroll bar.
+
+## A turn
 
 | 1. The big board | 2. Find a route | 3. Ride there | 4. Buy shops |
 |:---:|:---:|:---:|:---:|
@@ -41,7 +60,7 @@
 
 ## Reach the festival house
 
-<img src="docs/goal.jpg" width="100%" alt="A rider in front of a big festival house with flags and balloons, under the letters GOAL! and a prize of S$700K">
+<img src="docs/goal.jpg" width="100%" alt="A rider in front of a big festival house with flags and balloons, under the letters GOAL! and a prize of S$1.38M">
 
 **The destination is a big festival house that pops out of the map**, with flags, balloons and rays of light. The **closest way** is drawn on the roads, and the red arrow follows it.
 
@@ -64,9 +83,9 @@
 
 ## 53 cards
 
-<img src="docs/cards.jpg" width="100%" alt="A hand of cards: Weekly Bus Pass, Turbo Pedals, Pick a Number, Takeover Bid, Road Works, Merlion Charm, Grand Sale and Hungry Goat">
+<img src="docs/cards.jpg" width="100%" alt="Your cards: eight large cards on coloured tiles, such as Turbo Pedals, Takeover Bid and Hungry Goat">
 
-**Play one card in every turn.** Find them at Lucky Card and Golden Card stops, or buy them in a Card Shop.
+**Tap a card** to see it large and read what it does, then press **Use it!** You can play one card in every turn. Find them at Lucky Card and Golden Card stops, or buy them in a Card Shop.
 
 | | What they do | For example |
 |---|---|---|
@@ -79,12 +98,10 @@
 
 | Pick your rival | Close a road |
 |:---:|:---:|
-| <img src="docs/foe.jpg" width="400" alt="Who shall it be? Three rivals and how many of their shops can be taken"> | <img src="docs/works.jpg" width="400" alt="An orange road works sign on a stop"> |
+| <img src="docs/foe.jpg" width="400" alt="Who shall it be? Three rivals with surprised faces on large tiles"> | <img src="docs/works.jpg" width="400" alt="An orange road works sign on a stop"> |
 | Many cards are played **against one player**. You choose who | **Road Works** closes the stop where you are. Everybody else has to find **another way** |
 
 ## Six levels of computer players
-
-<img src="docs/setup.jpg" width="100%" alt="The page for a new game: number of players, six levels for the computer players, a flip calendar for the years, and three maps">
 
 | Level | | |
 |:---:|---|---|
@@ -95,7 +112,7 @@
 | **5** | **Expert** | Waits on the stops from which an exact throw is likely |
 | **6** | **Professional** | Plans up to the end of March, saves for whole hubs and renovates |
 
-Or choose **?** and every computer player gets a different level.
+Or choose **Mixed**, the die, and every computer player gets a different level.
 
 **The years are on a flip calendar.** Turn the two digits up or down: **01** is one year, and **00** is a hundred.
 
@@ -109,7 +126,7 @@ Or choose **?** and every computer player gets a different level.
 
 | The sky turns purple | Ten dice | All cards in the bin |
 |:---:|:---:|:---:|
-| <img src="docs/king-1.jpg" width="270" alt="The map in dark purple with King Suay behind a rider"> | <img src="docs/king-2.jpg" width="270" alt="King Suay rolls ten dice for 30 dots, which cost S$107.7M"> | <img src="docs/scene-2.jpg" width="270" alt="King Suay speaks in a cut scene"> |
+| <img src="docs/king-1.jpg" width="270" alt="The map in dark purple with King Suay behind a rider"> | <img src="docs/king-2.jpg" width="270" alt="King Suay rolls ten dice for 34 dots, which cost S$105.1M"> | <img src="docs/scene-2.jpg" width="270" alt="King Suay speaks in a cut scene"> |
 | From **year 4** on, the ghost can put on a crown | He rolls **ten dice**, and you pay for every dot | He empties your **whole hand**, or throws your shops away |
 
 **He also likes to drive.** His lorry does not stop for anybody, and the shops on its way are for sale again:
@@ -143,15 +160,19 @@ Or choose **?** and every computer player gets a different level.
 
 **When the last year is over**, everybody's money is added up on one screen, and the whole cast celebrates the winner beside a train, with fireworks and bougainvillea petals.
 
-## The characters
+## The characters are 3D
 
-<img src="docs/cast.jpg" width="100%" alt="The ten characters of the game on a street in Singapore: Chairman Goh, Vanda, Jaya, Kopi the otter, Auntie Lucky, Mr Bala, the Suay Ghost, King Suay, Little Suay and Quick Kera">
+<img src="docs/cast.jpg" width="100%" alt="The seven riders and the ten characters of the game as 3D figures">
+
+**All 17 characters, the ten food monsters, the bicycle, the bus, the train, the cab and the dragon boats are 3D figures**, with real light and shadows. They sit on the bicycle on the board, look out of the roof of a bus, talk in the scenes and cheer when they win.
+
+**They were modelled for this game.** The game shows finished pictures of them, so they look the same on a school computer and on a phone.
 
 **They host the game and pop up all the time.** Vanda drives, Kopi draws the destinations, Jaya sells the shops, Auntie Lucky sells cards, Mr Bala runs the bank, and Chairman Goh hands out the trophy. The ghosts and the monkey only want your money.
 
-- **Pick one of 7 riders** and tell them your name. Every other player gets a different one.
+- **Pick one of 7 riders.** Every other player gets a different one.
 - **Short scenes** play when you arrive, when a ghost moves in and when you own a whole hub. Tap to go on, or press **Skip**. In the settings you can choose **all, a few or none**.
-- Every Bus, MRT and Cab card starts with a **big entrance**. All characters were made for this game.
+- Every Bus, MRT and Cab card starts with a **big entrance**.
 
 ## Food monsters
 
@@ -163,7 +184,7 @@ Or choose **?** and every computer player gets a different level.
 
 | Helipad | Copy Shop | Lucky Draw | Swap Meet |
 |:---:|:---:|:---:|:---:|
-| <img src="docs/new-1.jpg" width="200" alt="Three hubs to fly to"> | <img src="docs/new-2.jpg" width="200" alt="Auntie Lucky asks which card to copy"> | <img src="docs/new-3.jpg" width="200" alt="The wheel of prizes at a Lucky Draw stop"> | <img src="docs/new-4.jpg" width="200" alt="Who shall it be? Rivals and how many cards they hold"> |
+| <img src="docs/new-1.jpg" width="200" alt="Three hubs to fly to"> | <img src="docs/new-2.jpg" width="200" alt="Auntie Lucky asks which card to copy"> | <img src="docs/new-3.jpg" width="200" alt="The reel of prizes at a Lucky Draw stop"> | <img src="docs/new-4.jpg" width="200" alt="Who shall it be? Rivals and how many cards they hold"> |
 | **Fly to one of three hubs** | **Copy a card** in your hand | **A free wheel of prizes.** With luck it pays S$800K, and more every year | **Take a card** from another player. Sometimes you get caught |
 
 **Makan Trail:** collect a stamp at Maxwell, Newton, Chinatown, Bedok and Clementi. A full card pays **S$1.5M**.
@@ -203,11 +224,11 @@ Or choose **?** and every computer player gets a different level.
 - **Play solo:** you against the computer.
 - **Map and length:** the whole island, the West or the East, and any number of years from **1 to 100**, or a **Showdown**.
 - **Computer players:** six levels, or one of each.
-- **Game settings:** money and cards at the start, the Suay Ghost and surprises. Everything is ready to play without touching them.
-- **Multiplayer:** on one device, or online with friends.
+- **Extras:** money and cards at the start, the Suay Ghost and surprises. Everything is ready to play without touching them.
+- **Multiplayer:** here on one screen, or online with friends.
 - **Achievements:** earn **38**, wear one as a badge beside your name, and pick the ones you want to aim for.
 - **Records:** your best games, wins, stops ridden and the time each game took.
-- **How to play:** the rules, **all 53 cards**, the food monsters and all special days.
+- **How to play:** a guide with pictures, all rules, **all 53 cards**, the food monsters and all special days.
 - **A living street** rolls by at the top. Its light follows the time on your clock, and your players ride in as you choose them.
 - **Music:** every part of the island has its own tune, and every player has a clink of their own.
 - **Settings:** sound, graphics and speed, a **navy** or **brown** page, and **Check for updates**.
@@ -238,8 +259,8 @@ Or choose **?** and every computer player gets a different level.
 
 ## Play with friends
 
-- **On one device:** choose **Multiplayer**, then **This device**, and pass it around.
-- **Online:** choose **Multiplayer**, then **Online**, press **Host a game** and share the 5-letter room code.
+- **On one device:** choose **Multiplayer**, then **Here**, and pass it around.
+- **Online:** choose **Multiplayer**, then **Online**, press **Make a room** and share the 5-letter code. Your friends press **Go in**.
 - **3 to 6 players.** The computer plays the empty seats.
 
 ## Install it
@@ -287,6 +308,6 @@ Open the menu during a game and choose **Save play log**. Later, choose **Replay
 
 ## Credits
 
-Bus stop names, codes and positions come from the Land Transport Authority (LTA DataMall), through the SG Bus Data project. The dates of holidays in 2027 come from the Ministry of Manpower and the Ministry of Education. The facts about the heroes come from the National Library Board (Singapore Infopedia and BiblioAsia), the National Heritage Board (Roots) and NParks. The city is a stylised drawing and the shop names are made up. 3D by three.js, online play by PeerJS. This is a hobby game with no link to any transport operator.
+Bus stop names, codes and positions come from the Land Transport Authority (LTA DataMall), through the SG Bus Data project. The dates of holidays in 2027 come from the Ministry of Manpower and the Ministry of Education. The facts about the heroes come from the National Library Board (Singapore Infopedia and BiblioAsia), the National Heritage Board (Roots) and NParks. The city is a stylised drawing and the shop names are made up. The 3D figures were made in Blender. 3D board by three.js, online play by PeerJS. This is a hobby game with no link to any transport operator.
 
 The earlier game in this repository, [City Loop SG](https://saifami5678.github.io/SBS-Cycle-SG-Game/city-loop/), can still be played.
