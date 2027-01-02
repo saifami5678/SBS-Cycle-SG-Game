@@ -49,8 +49,8 @@
 
 | 1. The big board | 2. Find a route | 3. Ride there | 4. Buy shops |
 |:---:|:---:|:---:|:---:|
-| <img src="docs/turn-1.jpg" width="200" alt="Kopi the otter beside a big board with a map of the island and the name of the first destination"> | <img src="docs/turn-2.jpg" width="200" alt="A route shown on the map with Go here and Cancel buttons"> | <img src="docs/turn-3.jpg" width="200" alt="A bus riding from stop to stop"> | <img src="docs/turn-4.jpg" width="200" alt="A box at the side with Buy shops, Buy from the top, Cards and End turn, and the list of shops"> |
-| Kopi flips through the stations. Press **Stop!** and the **first destination** is drawn | Throw the dice, press **Find routes**, and the places you can reach **blink upwards** | Or steer with the **arrow keys** or the pad | A **box at the side** opens: buy one shop, or **buy from the top** of the list |
+| <img src="docs/turn-1.jpg" width="200" alt="Kopi the otter beside a big board with a map of the island and the name of the first destination"> | <img src="docs/turn-2.jpg" width="200" alt="A route shown on the map with Go here and Cancel buttons"> | <img src="docs/turn-3.jpg" width="200" alt="A bus riding from stop to stop"> | <img src="docs/turn-4.jpg" width="200" alt="A box in the middle with Buy shops, Buy from the top, Cards and End turn, and the board all around it"> |
+| Kopi flips through the stations. Press **Stop!** and the **first destination** is drawn | Throw the dice, press **Find routes**, and the places you can reach **blink upwards** | Or steer with the **arrow keys** or the pad | A **box in the middle** opens: buy one shop, or **buy from the top** of the list |
 
 **Bus, MRT and Cab cards** roll more dice than the bicycle. After the last March, **cash, savings and shops** are added up, and the richest player wins.
 
@@ -60,7 +60,7 @@
 
 ## Reach the festival house
 
-<img src="docs/goal.jpg" width="100%" alt="A rider in front of a big festival house with flags and balloons, under the letters GOAL! and a prize of S$1.38M">
+<img src="docs/goal.jpg" width="100%" alt="A rider in front of a big festival house with flags and balloons, under the letters GOAL! and a prize of S$700K">
 
 **The destination is a big festival house that pops out of the map**, with flags, balloons and rays of light. The **closest way** is drawn on the roads, and the red arrow follows it.
 
@@ -73,9 +73,9 @@
 
 ## A box at every hub
 
-<img src="docs/hub.jpg" width="100%" alt="The box at the side of the board at Newton: Buy shops, Buy from the top, Cards and End turn, next to the list of shops with prices, profits and owners">
+<img src="docs/hub.jpg" width="100%" alt="The box in the middle of the board at Newton: Buy shops, Buy from the top, Cards and End turn, next to the list of shops with prices, profits and owners">
 
-**Whenever somebody stops at a hub, a small box opens at the side.** For computer players you can watch what they choose.
+**Whenever somebody stops at a hub, a box opens in the middle of the screen**, and you still see the board all around it. For computer players you can watch what they choose. Your cards, the card shop and the choice of a rival open in the same place.
 
 - **Buy shops:** pick them one by one. Sort the list by price or by profit.
 - **Buy from the top:** everything your cash is enough for, in the order of the list.
@@ -126,7 +126,7 @@ Or choose **Mixed**, the die, and every computer player gets a different level.
 
 | The sky turns purple | Ten dice | All cards in the bin |
 |:---:|:---:|:---:|
-| <img src="docs/king-1.jpg" width="270" alt="The map in dark purple with King Suay behind a rider"> | <img src="docs/king-2.jpg" width="270" alt="King Suay rolls ten dice for 34 dots, which cost S$105.1M"> | <img src="docs/scene-2.jpg" width="270" alt="King Suay speaks in a cut scene"> |
+| <img src="docs/king-1.jpg" width="270" alt="The map in dark purple with King Suay behind a rider"> | <img src="docs/king-2.jpg" width="270" alt="King Suay rolls ten dice for 29 dots, which cost S$89.6M"> | <img src="docs/scene-2.jpg" width="270" alt="King Suay speaks in a cut scene"> |
 | From **year 4** on, the ghost can put on a crown | He rolls **ten dice**, and you pay for every dot | He empties your **whole hand**, or throws your shops away |
 
 **He also likes to drive.** His lorry does not stop for anybody, and the shops on its way are for sale again:
@@ -166,7 +166,7 @@ Or choose **Mixed**, the die, and every computer player gets a different level.
 
 **All 17 characters, the ten food monsters, the bicycle, the bus, the train, the cab and the dragon boats are 3D figures**, with real light and shadows. They sit on the bicycle on the board, look out of the roof of a bus, talk in the scenes and cheer when they win.
 
-**They were modelled for this game.** The game shows finished pictures of them, so they look the same on a school computer and on a phone.
+**They were modelled for this game** like small toy figures, with round heads, shiny eyes and big shoes. The game shows finished pictures of them, so they look the same on a school computer and on a phone.
 
 **They host the game and pop up all the time.** Vanda drives, Kopi draws the destinations, Jaya sells the shops, Auntie Lucky sells cards, Mr Bala runs the bank, and Chairman Goh hands out the trophy. The ghosts and the monkey only want your money.
 
@@ -184,8 +184,8 @@ Or choose **Mixed**, the die, and every computer player gets a different level.
 
 | Helipad | Copy Shop | Lucky Draw | Swap Meet |
 |:---:|:---:|:---:|:---:|
-| <img src="docs/new-1.jpg" width="200" alt="Three hubs to fly to"> | <img src="docs/new-2.jpg" width="200" alt="Auntie Lucky asks which card to copy"> | <img src="docs/new-3.jpg" width="200" alt="The reel of prizes at a Lucky Draw stop"> | <img src="docs/new-4.jpg" width="200" alt="Who shall it be? Rivals and how many cards they hold"> |
-| **Fly to one of three hubs** | **Copy a card** in your hand | **A free wheel of prizes.** With luck it pays S$800K, and more every year | **Take a card** from another player. Sometimes you get caught |
+| <img src="docs/new-1.jpg" width="200" alt="Three maps of the island with a way to fly and the flag of the destination"> | <img src="docs/new-2.jpg" width="200" alt="Auntie Lucky asks which card to copy"> | <img src="docs/new-3.jpg" width="200" alt="The reel of prizes at a Lucky Draw stop"> | <img src="docs/new-4.jpg" width="200" alt="Who shall it be? Rivals and how many cards they hold"> |
+| **Fly to one of three hubs.** A small map shows the way | **Copy a card** in your hand | **A free wheel of prizes.** With luck it pays S$800K, and more every year | **Take a card** from another player. Sometimes you get caught |
 
 **Makan Trail:** collect a stamp at Maxwell, Newton, Chinatown, Bedok and Clementi. A full card pays **S$1.5M**.
 
@@ -196,7 +196,7 @@ Or choose **Mixed**, the die, and every computer player gets a different level.
 - **Little houses in your colour** grow on every hub where you own something.
 - **A hub jumps** on the map when you can afford everything that is for sale there. Own the whole hub and its profit doubles, and you can **renovate** its shops: twice the value and twice the profit.
 - **Prices go up 1.5 times every 5 years**, for shops and land. What you own is worth more too, and earns more.
-- **The first destination pays S$700K**, and every next one pays **1.12 times** as much as the one before, up to S$1B.
+- **The first destination pays S$700K**, and every next one pays **1.03 times** as much as the one before, up to S$1B.
 
 ## Vanda, your bus captain
 
@@ -216,11 +216,33 @@ Or choose **Mixed**, the die, and every computer player gets a different level.
 - **In fashion:** every April another kind of business, such as food or shopping, becomes popular and earns double.
 - **Surprises:** a gang of otters may help itself to your cash, a lucky bag lets you pick one of three, and a film crew can make one of your shops famous.
 
+## 10 save files for every player
+
+<img src="docs/files.jpg" width="100%" alt="Ten numbered save files on coloured tiles, seven with a rider and three empty ones">
+
+**Come with the [installed app](https://saifami5678.github.io/SBS-Cycle-SG-Game/get/).** Press **Save files** on the main page.
+
+- **Ten numbered files** for every player. Each one shows who is in the lead and how far the game has come.
+- **Up to 8 players** can share the app, each with files, achievements and records of their own.
+- **Start a game in any file**, give it a name, copy it, or delete it. The game saves itself after every turn.
+- **Nothing to look after:** the files live inside the app, not in the folders of your laptop. If you delete the app together with its data, the files go too.
+
+In the browser, **Continue** keeps your last 3 games.
+
+## More than 200 sounds
+
+**Every moment has a sound of its own.** Large amounts sound larger, each special day has its own little tune, and the last five steps to the destination climb up the scale.
+
+- **16 tunes:** one for each part of the island, and others for the shops, the small games, the results of the year, a rainy month, the Suay Ghost and King Suay.
+- **Listen to the island:** koels and frogs, the sea, buses and trains, and the horn of a ship, depending on where you are.
+- **Turn it up or down:** sounds and music can be **Off, Quiet, Normal or Loud**.
+- **All made for this game.** The sounds are played by the game itself, without any recordings.
+
 ## Many ways to play
 
 <img src="docs/menu.jpg" width="100%" alt="The main page: a street in Singapore with four riders, and a menu drawn as an MRT line: Continue, Play solo, Multiplayer, Achievements, Records, Replays, How to play and Settings">
 
-- **Continue:** keep up to **3 saved games**. Every game saves by itself.
+- **Continue** in the browser, or **Save files** in the app. Every game saves by itself.
 - **Play solo:** you against the computer.
 - **Map and length:** the whole island, the West or the East, and any number of years from **1 to 100**, or a **Showdown**.
 - **Computer players:** six levels, or one of each.
@@ -230,7 +252,6 @@ Or choose **Mixed**, the die, and every computer player gets a different level.
 - **Records:** your best games, wins, stops ridden and the time each game took.
 - **How to play:** a guide with pictures, all rules, **all 53 cards**, the food monsters and all special days.
 - **A living street** rolls by at the top. Its light follows the time on your clock, and your players ride in as you choose them.
-- **Music:** every part of the island has its own tune, and every player has a clink of their own.
 - **Settings:** sound, graphics and speed, a **navy** or **brown** page, and **Check for updates**.
 
 ## The stops
@@ -251,11 +272,20 @@ Or choose **Mixed**, the die, and every computer player gets a different level.
 
 **Zoom in** and the station names appear. **Tap any stop once** to read about it. And watch out for the **Suay Ghost**: when someone reaches the goal, it follows whoever is farthest away. **Ride over another player and it jumps to them at once.** Avoid everyone and it stays with you. Keep it too long and it may put on a crown.
 
-## The map
+## A small 3D city
+
+<img src="docs/city.jpg" width="100%" alt="Four riders on bicycles at Orchard, among MRT stations with glass roofs, shopping malls, trees and streets with cars">
+
+**The island looks like a model made by hand**, with soft light, shadows and lots of small things to find: markets with umbrellas, playgrounds between the flats, bus stops with covered walkways, pools, football fields and cars that drive on the left.
+
+| In the evening | In the housing estates |
+|:---:|:---:|
+| <img src="docs/city-2.jpg" width="400" alt="The city at night with lit windows and street lamps"> | <img src="docs/city-3.jpg" width="400" alt="Blocks of flats around a playground, beside a bus interchange"> |
+| **Windows and street lamps light up** when the clock in the game says evening | **Every region has its own look**, such as the red shophouses in Chinatown, cranes at the port, planes at Changi and farms in Kranji |
 
 <img src="docs/map.jpg" width="100%" alt="The whole island with its 37 regions, roads and MRT lines">
 
-**559 stops in 37 regions.** Each region has its own look: red shophouses in Chinatown, flats with orange roofs in Tampines, cranes at the port, planes at Changi and farms in Kranji.
+**559 stops in 37 regions.** Only the part that you look at is loaded, so it also runs on a school computer and on a phone. Under **Settings** you can choose between **Low, Medium and High** graphics, or a light **2D** map.
 
 ## Play with friends
 
@@ -308,6 +338,6 @@ Open the menu during a game and choose **Save play log**. Later, choose **Replay
 
 ## Credits
 
-Bus stop names, codes and positions come from the Land Transport Authority (LTA DataMall), through the SG Bus Data project. The dates of holidays in 2027 come from the Ministry of Manpower and the Ministry of Education. The facts about the heroes come from the National Library Board (Singapore Infopedia and BiblioAsia), the National Heritage Board (Roots) and NParks. The city is a stylised drawing and the shop names are made up. The 3D figures were made in Blender. 3D board by three.js, online play by PeerJS. This is a hobby game with no link to any transport operator.
+Bus stop names, codes and positions come from the Land Transport Authority (LTA DataMall), through the SG Bus Data project. The dates of holidays in 2027 come from the Ministry of Manpower and the Ministry of Education. The facts about the heroes come from the National Library Board (Singapore Infopedia and BiblioAsia), the National Heritage Board (Roots) and NParks. The city is a stylised drawing and the shop names are made up. The 3D figures and nearly all buildings were modelled for this game. The small cars come from the free City Builder Bits by Kay Lousberg (KayKit, CC0). 3D board by three.js, online play by PeerJS. This is a hobby game with no link to any transport operator.
 
 The earlier game in this repository, [City Loop SG](https://saifami5678.github.io/SBS-Cycle-SG-Game/city-loop/), can still be played.

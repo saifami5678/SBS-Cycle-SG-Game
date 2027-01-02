@@ -21,12 +21,12 @@
     { "src": "shots/roulette.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "Kopi draws the first destination on the big board" },
     { "src": "shots/season.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "Vanda announces the special days of Singapore" },
     { "src": "shots/play.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "Race across Singapore" },
-    { "src": "shots/goal.jpg", "sizes": "1200x675", "type": "image/jpeg", "form_factor": "wide", "label": "Reach the festival house first and win the prize" },
-    { "src": "shots/fun.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "A hand of cards" },
+    { "src": "shots/goal.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "Reach the festival house first and win the prize" },
+    { "src": "shots/city.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "Ride through a small 3D city" },
     { "src": "shots/routes.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "Find a route and choose where to go" },
     { "src": "shots/hub.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "Buy shops from the box at every hub" },
     { "src": "shots/phone1.jpg", "sizes": "780x1500", "type": "image/jpeg", "form_factor": "narrow", "label": "Play on a phone" },
-    { "src": "shots/phone2.jpg", "sizes": "780x1500", "type": "image/jpeg", "form_factor": "narrow", "label": "Arrive first for fireworks and a prize" },
+    { "src": "shots/phone2.jpg", "sizes": "780x1500", "type": "image/jpeg", "form_factor": "narrow", "label": "Choose who you want to be" },
     { "src": "shots/phone3.jpg", "sizes": "780x1500", "type": "image/jpeg", "form_factor": "narrow", "label": "Buy shops on a phone" }
   ]
 }
